@@ -1,5 +1,795 @@
 [
   {
+    "id": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2J6Z0FIYzNFRGZuTVNISnZUTXZSQVVFTGxCcHNoZjVtV0FMY09HSkt3S0xUdVhadHN1WXhlRmxjVEMxNTRySGxFTnNrQXMzNGgtbklpMl9xOEQzby12WkZBdEFxbmtuTTVTV1NfZklNal9wVXktNzNOZ1pSZHVxR2lnTzlLZFYwcEVYQmlnYTBacURuU3dsa0VmcVVVRU9QOTV5U284VDJpSHduV3BDaTdsZw?oc=5",
+    "t": "Samsun’da Lovelet Önünde Zincirleme Kaza! 5 Araç Birbirine Girdi, 3 Kişi Yaralandı - Samsun İlk Haber",
+    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZ2J6Z0FIYzNFRGZuTVNISnZUTXZSQVVFTGxCcHNoZjVtV0FMY09HSkt3S0xUdVhadHN1WXhlRmxjVEMxNTRySGxFTnNrQXMzNGgtbklpMl9xOEQzby12WkZBdEFxbmtuTTVTV1NfZklNal9wVXktNzNOZ1pSZHVxR2lnTzlLZFYwcEVYQmlnYTBacURuU3dsa0VmcVVVRU9QOTV5U284VDJpSHduV3BDaTdsZw?oc=5",
+    "src": "Samsun İlk Haber",
+    "d": "2027-01-01T22:00:37+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.gazetearena.com/2-ocak-2027-resmi-gazete-kararlari",
+    "t": "2 Ocak 2027 Resmi Gazete kararları",
+    "u": "https://www.gazetearena.com/2-ocak-2027-resmi-gazete-kararlari",
+    "src": "Gazete Arena",
+    "d": "2027-01-02T00:28:00+03:00",
+    "desc": "2 Ocak 2027 tarihli Resmi Gazete'de müdahaleli olmayan araştırmaların etik kurullarına ilişkin yönetmelik ile mal ve hizmet tedarikinde geç ödemelere uygulanacak temerrüt faiz oranı hakkında tebliğ yayımlandı.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/resmi-gazete-kararlari-2-ocak-atama.jpg",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://www.samsunhaber.com/ses-sistemiyle-yuksek-sesle-gezmek-27-bin-liraya-mal-oldu",
+    "t": "Ses sistemiyle yüksek sesle gezmek 27 bin liraya mal oldu",
+    "u": "https://www.samsunhaber.com/ses-sistemiyle-yuksek-sesle-gezmek-27-bin-liraya-mal-oldu",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T23:56:00+03:00",
+    "desc": "Aksaray'da aracın bagajına yaptırdığı özel ses sistemi ile yüksek sesli müzik yayını yaparak seyreden sürücüye 27 bin lira para cezası kesilirken, araç trafikten men edilerek otoparka çektirildi.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/basliksiz-1-286.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/video/samsunda-1-kisinin-oldugu-5-kisinin-yaralandigi-saldirinin-goruntuleri-ortaya-cikti",
+    "t": "Samsun'da 1 kişinin öldüğü, 5 kişinin yaralandığı saldırının görüntüleri ortaya çıktı",
+    "u": "https://www.samsungazetesi.com/video/samsunda-1-kisinin-oldugu-5-kisinin-yaralandigi-saldirinin-goruntuleri-ortaya-cikti",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T23:49:00+03:00",
+    "desc": "Samsun'un Vezirköprü ilçesinde 1 kişinin hayatını kaybettiği, 5 kişinin yaralandığı silahlı saldırının güvenlik kamerası görüntüleri ortaya çıktı.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsundaki-olumlu-catimanin-goruntuleri-ortaya-cikti.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/samsunsporun-en-uzun-sure-gorev-yapan-teknik-direktorleri",
+    "t": "Samsunspor'un en uzun süre görev yapan teknik direktörleri",
+    "u": "https://www.samsungazetesi.com/samsunsporun-en-uzun-sure-gorev-yapan-teknik-direktorleri",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T23:44:00+03:00",
+    "desc": "SAMSUNSPOR HABER... Samsunspor tarihinde uzun süre görev yapan teknik direktörler arasında Nuri Asan, Gheorghe Multescu ve Thomas Reis gibi isimler öne çıkıyor.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsunsporun-en-uzun-sure-gorev-yapan-teknik-direktorleri-1280x721.jpg",
+    "kat": "Spor"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/video/samsunda-evinin-onunde-silahli-saldiriya-ugrayan-17-yasindaki-cocuk-yaralandi",
+    "t": "Samsun'da evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı",
+    "u": "https://www.samsungazetesi.com/video/samsunda-evinin-onunde-silahli-saldiriya-ugrayan-17-yasindaki-cocuk-yaralandi",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T23:19:00+03:00",
+    "desc": "Samsun'da evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsunda-kanli-olay-1127.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/fatma-betul-sayan-kaya-ile-ilgili-avmye-gitti-iddiasi",
+    "t": "Fatma Betül Sayan Kaya ile ilgili \"AVM'ye gitti\" iddiası!",
+    "u": "https://www.samsungazetesi.com/fatma-betul-sayan-kaya-ile-ilgili-avmye-gitti-iddiasi",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T23:16:00+03:00",
+    "desc": "Fon soruşturması kapsamında ev hapsinde bulunan Fatma Betül Sayan Kaya'nın alışveriş merkezine gittiği iddiası İstanbul Cumhuriyet Başsavcılığı tarafından yalanlandı.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/fatma-betul-sayan-kaya-iddiasina-savciliktan-yalanlama.jpg",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://www.gazetearena.com/aol-sinav-sonuclarinin-aciklanacagi-tarih-belli-oldu-mu",
+    "t": "AÖL sınav sonuçlarının açıklanacağı tarih belli oldu mu?",
+    "u": "https://www.gazetearena.com/aol-sinav-sonuclarinin-aciklanacagi-tarih-belli-oldu-mu",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T23:07:00+03:00",
+    "desc": "Açık Öğretim Lisesi 2026-2027 eğitim öğretim yılı 1. dönem sınavlarına katılan öğrenciler sonuç tarihine odaklandı. Milli Eğitim Bakanlığının takvimine göre sınav sonuçları 21 Ocak 2027 Perşembe günü erişime açılacak.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/acik-lise-sinav-sonuclarii.jpg",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFlqVzJKSmNIVjdFaTd5NnNrVlZ1djA1Tml6bTdoRXVpSjBBRDZBb19BUmZWcWR6VFRoQnFfakZGQWZuRGxMZ1BMeEVXRWRQTDZObEloSktCbWlWbXNWS2lUUVE5YWhpTzZwS3hpbDdFRnBQWF9pT3gxVzNtaTE0U2pqMXFNVUpGYkVoUC1zTjV6VXBjcEd5R3ZRTTdaQkVSRnVxajl6blQ4ekpiaWc?oc=5",
+    "t": "Samsun Canik'te zabıtalardan market ve pazarlara 2027 yılı denetimi - Samsun Kent Haber",
+    "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeFlqVzJKSmNIVjdFaTd5NnNrVlZ1djA1Tml6bTdoRXVpSjBBRDZBb19BUmZWcWR6VFRoQnFfakZGQWZuRGxMZ1BMeEVXRWRQTDZObEloSktCbWlWbXNWS2lUUVE5YWhpTzZwS3hpbDdFRnBQWF9pT3gxVzNtaTE0U2pqMXFNVUpGYkVoUC1zTjV6VXBjcEd5R3ZRTTdaQkVSRnVxajl6blQ4ekpiaWc?oc=5",
+    "src": "Samsun Kent Haber",
+    "d": "2027-01-01T19:57:43+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Ekonomi"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTlVvdnZ3YnR4UERIZUYtbDhtQ2l1SklyeGoyV3VzaXhiTnBsaGc2LWNiay1UanVObUxtSTVuOVdYYnEyUy1iX2tQMlNaNWFtVFNMRTFVS3FoN0I1YnZVb1phd2dxOUdYeHlTeENMSzk0SmR1QXNqSloxQ0JabzBUMHVpcWt0WHRkVlhuTU1TS2NhNXk3VFE4V3piVEYwTEYzU0ZCSW1rVW5hREMxWUc0NA?oc=5",
+    "t": "Samsun’da evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı - Samsun Haber",
+    "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPTlVvdnZ3YnR4UERIZUYtbDhtQ2l1SklyeGoyV3VzaXhiTnBsaGc2LWNiay1UanVObUxtSTVuOVdYYnEyUy1iX2tQMlNaNWFtVFNMRTFVS3FoN0I1YnZVb1phd2dxOUdYeHlTeENMSzk0SmR1QXNqSloxQ0JabzBUMHVpcWt0WHRkVlhuTU1TS2NhNXk3VFE4V3piVEYwTEYzU0ZCSW1rVW5hREMxWUc0NA?oc=5",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T19:57:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsunhaber.com/video/samsunda-evinin-onunde-silahli-saldiriya-ugrayan-17-yasindaki-cocuk-yaralandi",
+    "t": "Samsun’da evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı",
+    "u": "https://www.samsunhaber.com/video/samsunda-evinin-onunde-silahli-saldiriya-ugrayan-17-yasindaki-cocuk-yaralandi",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T22:57:00+03:00",
+    "desc": "Samsun’da evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/3-535.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMW5JTE43VHdoV1k3Mk5wWUdMeklwMGRDZUNidlA1eWloRmVrbE1iQXpjQmJqNzloT3NCd2QxdE1lQTJBZ3hHYlI2bTRnQkE0d0RfY2ZEMmdFeDZQSjZVUUgxak10aVJpcUJwVnk1YVl6OG9Sa2gtRUxNV2lZWTlkQ1pieFh3emRYaWRNYXJMVjNkM3FReF9aaVJiYW5KXzZ4V0HSAaQBQVVfeXFMUGZpd0tfMkRZWU9YVVFlLXBjaEhKNUN6UUJ5SHE2T3ZJcS1pY3RDMGx6QkNweGlxNk1DaS1wMjhxR3lFVzhkLVN2NUt1Y09jWnNTNWFEVldNQ1BuOEdZVUtFWkNJMzlxc1IyNXk0QU5EeHA4SzFqQlZrcllqQlZsdnNqVnBtb3paalM1aDgtb1JNbE90RnhTWFpydTVKNVJ4bEtTak4?oc=5",
+    "t": "Samsun’da 1 kişinin öldüğü saldırının görüntüleri ortaya çıktı! - Sabah",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMW5JTE43VHdoV1k3Mk5wWUdMeklwMGRDZUNidlA1eWloRmVrbE1iQXpjQmJqNzloT3NCd2QxdE1lQTJBZ3hHYlI2bTRnQkE0d0RfY2ZEMmdFeDZQSjZVUUgxak10aVJpcUJwVnk1YVl6OG9Sa2gtRUxNV2lZWTlkQ1pieFh3emRYaWRNYXJMVjNkM3FReF9aaVJiYW5KXzZ4V0HSAaQBQVVfeXFMUGZpd0tfMkRZWU9YVVFlLXBjaEhKNUN6UUJ5SHE2T3ZJcS1pY3RDMGx6QkNweGlxNk1DaS1wMjhxR3lFVzhkLVN2NUt1Y09jWnNTNWFEVldNQ1BuOEdZVUtFWkNJMzlxc1IyNXk0QU5EeHA4SzFqQlZrcllqQlZsdnNqVnBtb3paalM1aDgtb1JNbE90RnhTWFpydTVKNVJ4bEtTak4?oc=5",
+    "src": "Sabah",
+    "d": "2027-01-01T19:53:13+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/samsunda-cocuklarla-gidilecek-15-guzel-yer",
+    "t": "Samsun'da çocuklarla gidilecek 15 güzel yer",
+    "u": "https://www.samsungazetesi.com/samsunda-cocuklarla-gidilecek-15-guzel-yer",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T22:51:00+03:00",
+    "desc": "SAMSUN HABER... Samsun'da çocuklarıyla keyifli vakit geçirmek isteyen aileler için müzelerden doğa parklarına, sahillerden oyun alanlarına kadar 15 gezi önerisi.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsunda-cocuklarla-gidilecek-15-yer-1280x721.jpg",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fckRNaTZIOVFxTi1pTDBXcERDNm14cTV6XzR5WXZWdzVGaUtsOVlSMXFfdGRHWWVvZlRSTE9nODhxLXljZGIwWko5dGlOUFY3bk45UFlzSUx6Y2FQWF96LUlSOGEwZUF6cXNPTkdRcml6VU42MTVuOWNpcmRiUQ?oc=5",
+    "t": "Samsun'da çocuklarla gidilecek 15 güzel yer - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9fckRNaTZIOVFxTi1pTDBXcERDNm14cTV6XzR5WXZWdzVGaUtsOVlSMXFfdGRHWWVvZlRSTE9nODhxLXljZGIwWko5dGlOUFY3bk45UFlzSUx6Y2FQWF96LUlSOGEwZUF6cXNPTkdRcml6VU42MTVuOWNpcmRiUQ?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T19:51:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://www.gazetearena.com/abdullah-avcinin-aci-gunu",
+    "t": "Abdullah Avcı'nın acı günü",
+    "u": "https://www.gazetearena.com/abdullah-avcinin-aci-gunu",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T22:51:00+03:00",
+    "desc": "Trabzonspor’un eski teknik direktörü Abdullah Avcı’nın babası Muhsin Avcı hayatını kaybetti. Türkiye Futbol Federasyonu (TFF) ve Trabzonspor Kulübü, yayımladıkları mesajlarla Avcı ve ailesine başsağlığı diledi.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/babasini-kaybetti.jpg",
+    "kat": "Spor"
+  },
+  {
+    "id": "https://www.samsunhaber.com/samsunda-1-kisinin-oldugu-5-kisinin-yaralandigi-saldirinin-goruntuleri-ortaya-cikti",
+    "t": "Samsun'da 1 kişinin öldüğü, 5 kişinin yaralandığı saldırının görüntüleri ortaya çıktı",
+    "u": "https://www.samsunhaber.com/samsunda-1-kisinin-oldugu-5-kisinin-yaralandigi-saldirinin-goruntuleri-ortaya-cikti",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T22:50:00+03:00",
+    "desc": "Samsun'un Vezirköprü ilçesinde 1 kişinin hayatını kaybettiği, 5 kişinin yaralandığı silahlı saldırının güvenlik kamerası görüntüleri ortaya çıktı.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/1-834.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.hedefhalk.com/samsun-fuardaki-dugun-salonlari-yikiliyor-yeni-adres-belli-oldu",
+    "t": "Samsun fuardaki düğün salonları yıkılıyor: Yeni adres belli oldu",
+    "u": "https://www.hedefhalk.com/samsun-fuardaki-dugun-salonlari-yikiliyor-yeni-adres-belli-oldu",
+    "src": "Hedef Halk",
+    "d": "2027-01-01T22:48:00+03:00",
+    "desc": "Samsun Büyükşehir Belediyesi, eski fuar alanındaki düğün salonlarını Ankara Yolu'na taşıyor. Yıkımın iki ay içinde başlaması planlanıyor.",
+    "img": "https://hedefhalkcom.teimg.com/crop/1280x720/hedefhalk-com/uploads/2027/01/samsun-fuat-dugun.jpg",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://www.samsunhaber.com/samsunda-evinin-onunde-silahli-saldiriya-ugrayan-17-yasindaki-cocuk-yaralandi",
+    "t": "Samsun’da evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı",
+    "u": "https://www.samsunhaber.com/samsunda-evinin-onunde-silahli-saldiriya-ugrayan-17-yasindaki-cocuk-yaralandi",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T22:47:00+03:00",
+    "desc": "Samsun’da evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/3-535.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVC0zUEhLcFhuOENaRFZBRVo5T285WV9heUVua0hGNmV6OWhBVHh3VTVzTlNGM3dwYS1qVUFsMDRMUk41WmVWVXBXeW5td3dzZDdFdG4yVEItcFVnV19Ic2dsY1I2bll5VGxjWVdXNURsclN4ZWVmRjRiMVRKRzI2OXo5X245TlY5NUlBMFJURVNscWVtLThjRUJMYjVSWkJiZ0x5ZWk0MlppYlZYVjA2bXVsMFFuV2U1SFdTOdIBV0FVX3lxTE5sZThFSGlCMlNBVzF0MlVKTHQ0WUNQQTBPUko2T1gxMWRLazJ2UFlCZ3dHMkFDcldqMjN3Y0V4V3FNWk52YUhydTRSNHc2dG9pcHQ0NEsxMA?oc=5",
+    "t": "Samsun Vezirköprü'de 1 Ölü, 5 Yaralı Silahlı Saldırıya Dair Görüntüler Yayınlandı - Mersin Haber",
+    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVC0zUEhLcFhuOENaRFZBRVo5T285WV9heUVua0hGNmV6OWhBVHh3VTVzTlNGM3dwYS1qVUFsMDRMUk41WmVWVXBXeW5td3dzZDdFdG4yVEItcFVnV19Ic2dsY1I2bll5VGxjWVdXNURsclN4ZWVmRjRiMVRKRzI2OXo5X245TlY5NUlBMFJURVNscWVtLThjRUJMYjVSWkJiZ0x5ZWk0MlppYlZYVjA2bXVsMFFuV2U1SFdTOdIBV0FVX3lxTE5sZThFSGlCMlNBVzF0MlVKTHQ0WUNQQTBPUko2T1gxMWRLazJ2UFlCZ3dHMkFDcldqMjN3Y0V4V3FNWk52YUhydTRSNHc2dG9pcHQ0NEsxMA?oc=5",
+    "src": "Mersin Haber",
+    "d": "2027-01-01T19:33:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Asayiş"
+  },
+  {
+    "id": "https://www.samsuncanlihaber.com/samsunda-1-kisinin-oldugu-5-kisinin-yaralandigi-saldirinin-goruntuleri-ortaya-cikti",
+    "t": "Samsun'da 1 kişinin öldüğü, 5 kişinin yaralandığı saldırının görüntüleri ortaya çıktı",
+    "u": "https://www.samsuncanlihaber.com/samsunda-1-kisinin-oldugu-5-kisinin-yaralandigi-saldirinin-goruntuleri-ortaya-cikti",
+    "src": "Samsun Canlı Haber",
+    "d": "2027-01-01T22:33:00+03:00",
+    "desc": "Samsun'un Vezirköprü ilçesinde 1 kişinin hayatını kaybettiği, 5 kişinin yaralandığı silahlı saldırının güvenlik kamerası görüntüleri ortaya çıktı.",
+    "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2027/01/agency/iha/samsunda-1-kisinin-oldugu-5-kisinin-yaralandigi-saldirinin-goruntuleri-ortaya-cikti.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.gazetearena.com/enkazlarin-arasindan-turkiyeye-tesekkur-mesaji",
+    "t": "Enkazların arasından Türkiye'ye teşekkür mesajı",
+    "u": "https://www.gazetearena.com/enkazlarin-arasindan-turkiyeye-tesekkur-mesaji",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T22:30:00+03:00",
+    "desc": "Gazze'de İsrail saldırılarında yıkılan binaların enkazı üzerinde bir araya gelen çocuklar, Türk bayrakları açarak Türkiye'ye teşekkür mesajı verdi. Duygulandıran görüntüler, Galata Köprüsü'ndeki Filistin'e destek yürüyüşüyle eş zamanlı kaydedildi.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/gazzede-yurekleri-isitan-goruntu.jpg",
+    "kat": "Ekonomi"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/samsunda-ikinci-el-otomobil-pazari-nerede",
+    "t": "Samsun'da ikinci el otomobil pazarı nerede?",
+    "u": "https://www.samsungazetesi.com/samsunda-ikinci-el-otomobil-pazari-nerede",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T22:15:00+03:00",
+    "desc": "SAMSUN HABER... Samsun'da ikinci el otomobil almak veya satmak isteyen vatandaşlar açık oto pazarlarını, galericiler sitelerini ve araç alım koşullarını araştırıyor.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsunda-ikinci-el-otomobil-pazarlari.webp",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPdVR1VDVKeUR6QmQwZ2Fvb2ZTYUx6Y3dzRFBLSTRrMzBIbHpRTWVJZmtmM2pZUlo4dXJ6YmJXakQzMldaMElpenRqdXJPR0RJWVBacUxWcHlNNmNZUkl1Tjc2Qy1STmxWQXFDeGdVRm1LQzRfZjlUT0Zhaks?oc=5",
+    "t": "Samsun ikinci el oto pazarı nerede, hangi gün kuruluyor? - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBPdVR1VDVKeUR6QmQwZ2Fvb2ZTYUx6Y3dzRFBLSTRrMzBIbHpRTWVJZmtmM2pZUlo4dXJ6YmJXakQzMldaMElpenRqdXJPR0RJWVBacUxWcHlNNmNZUkl1Tjc2Qy1STmxWQXFDeGdVRm1LQzRfZjlUT0Zhaks?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T19:15:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://www.hedefhalk.com/samsunda-silahli-saldiri-17-yasindaki-cocuk-hastaneye-kaldirildi",
+    "t": "Samsun'da silahlı saldırı: 17 yaşındaki çocuk hastaneye kaldırıldı",
+    "u": "https://www.hedefhalk.com/samsunda-silahli-saldiri-17-yasindaki-cocuk-hastaneye-kaldirildi",
+    "src": "Hedef Halk",
+    "d": "2027-01-01T22:02:00+03:00",
+    "desc": "Samsun'un İlkadım ilçesi Ataköy Mahallesi'nde evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralanarak hastaneye kaldırıldı.",
+    "img": "https://hedefhalkcom.teimg.com/crop/1280x720/hedefhalk-com/uploads/2027/01/samsun-evinin-onunde-vuruldu.jpg",
+    "kat": "Asayiş"
+  },
+  {
+    "id": "https://www.gazetearena.com/samsunda-17-yasindaki-cocuga-evinin-onunde-silahli-saldiri",
+    "t": "Samsun’da 17 yaşındaki çocuğa evinin önünde silahlı saldırı",
+    "u": "https://www.gazetearena.com/samsunda-17-yasindaki-cocuga-evinin-onunde-silahli-saldiri",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T21:59:00+03:00",
+    "desc": "Samsun’un İlkadım ilçesinde evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk, bacağına isabet eden kurşunla yaralandı. Hastaneye kaldırılan çocuğun tedavisi sürerken, kaçan şüphelinin yakalanması için çalışma başlatıldı.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/17-yasindaki-cocuga-silahli-saldiri-samsun.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsunhaber.com/mezarlikta-yumruklu-kavga-3-yarali",
+    "t": "Mezarlıkta yumruklu kavga: 3 yaralı",
+    "u": "https://www.samsunhaber.com/mezarlikta-yumruklu-kavga-3-yarali",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T21:51:00+03:00",
+    "desc": "Adıyaman'da yaklaşık 40 gün önce evinde üzerine devrilen yatakların altında ölü bulunan kadının kabri başında, yakınları yumruk yumruğa birbirine girdi. Olayda 3 kişi yaralandı.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/1-833.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.gazetegercek.com.tr/samsunda-silahli-saldiri-17-yasindaki-cocuk-yaralandi/248900",
+    "t": "Samsun’da silahlı saldırı! 17 yaşındaki çocuk yaralandı",
+    "u": "https://www.gazetegercek.com.tr/samsunda-silahli-saldiri-17-yasindaki-cocuk-yaralandi/248900",
+    "src": "Gazete Gerçek",
+    "d": "2027-01-01T21:50:09+03:00",
+    "desc": "Samsun’da, 17 yaşındaki çocuk evinin önünde silahlı saldırıya uğradı.",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/samsunda-17-yasindaki-cocuga-silahli-saldiri",
+    "t": "Samsun'da 17 yaşındaki çocuğa silahlı saldırı!",
+    "u": "https://www.samsungazetesi.com/samsunda-17-yasindaki-cocuga-silahli-saldiri",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T21:50:00+03:00",
+    "desc": "SAMSUN HABER... Samsun'un İlkadım ilçesinde evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı. Şüphelinin yakalanması için çalışma başlatıldı.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsun-ilkadimda-17-yasindaki-cocuga-silahli-saldiri-kapak.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT3pGRWl5amxWQW9KZll4T3V3bGVpSUoyTVpHdE10c2ZacmJqRkVWRUtZQV9Xbi1oWUNuZ2lfdjJ6bzNqTVFvTHRWUlJwZ1VUcGl6Tlk1SmdnbG1TNl82TGFIRl83NnQ4YVUwRDJaWlVseld4Z2tzT3FQcXBtcVZnaW45bDZ1ZUJsaWNza1hTMNIBkgFBVV95cUxOdDQyNFdnWUlWd2hPbkFmdWVXb05hV0R2N2R4elN5VjVJUGFEc25DOWtUckg1Unphc0pZc3hITWRVVmxmcy1lY2JVTGlQY0RYaW5JUTlFYU0xcFZFX0lfbjlXYllldGh4OTVUeGJfODBLbGtSMzkzTmF6dXp4TlpVbTZ5QURpdDZSWWEyUzI2NVM2UQ?oc=5",
+    "t": "Samsunspor'da transfer harekatı! Üç isim gündemde - Sporx.com",
+    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPT3pGRWl5amxWQW9KZll4T3V3bGVpSUoyTVpHdE10c2ZacmJqRkVWRUtZQV9Xbi1oWUNuZ2lfdjJ6bzNqTVFvTHRWUlJwZ1VUcGl6Tlk1SmdnbG1TNl82TGFIRl83NnQ4YVUwRDJaWlVseld4Z2tzT3FQcXBtcVZnaW45bDZ1ZUJsaWNza1hTMNIBkgFBVV95cUxOdDQyNFdnWUlWd2hPbkFmdWVXb05hV0R2N2R4elN5VjVJUGFEc25DOWtUckg1Unphc0pZc3hITWRVVmxmcy1lY2JVTGlQY0RYaW5JUTlFYU0xcFZFX0lfbjlXYllldGh4OTVUeGJfODBLbGtSMzkzTmF6dXp4TlpVbTZ5QURpdDZSWWEyUzI2NVM2UQ?oc=5",
+    "src": "Sporx.com",
+    "d": "2027-01-01T18:50:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Spor"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemJkdGZCcy1qLUh0WG11WFF1X0xFTlVhczdmQmlUdG9VM0lDZTBVTjJ2Zy1XMVNCQnpnbzZFRFdMY0xOLXYtUDB0LWp4aW5RN2pTdGN3ZFFMNk5XOGJJZEU2TnJzY1d4NnlTLUNabUw1NmhDeWxHbnJMLWFVOU9FeQ?oc=5",
+    "t": "Samsun'da 17 yaşındaki çocuğa silahlı saldırı! - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemJkdGZCcy1qLUh0WG11WFF1X0xFTlVhczdmQmlUdG9VM0lDZTBVTjJ2Zy1XMVNCQnpnbzZFRFdMY0xOLXYtUDB0LWp4aW5RN2pTdGN3ZFFMNk5XOGJJZEU2TnJzY1d4NnlTLUNabUw1NmhDeWxHbnJMLWFVOU9FeQ?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T18:50:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Asayiş"
+  },
+  {
+    "id": "https://www.gazetearena.com/bakan-ciftci-mucurdaki-memur-alimi-iddialarini-inceletme-talimati-verdi",
+    "t": "Bakan Çiftçi, Mucur'daki memur alımı iddialarını inceletme talimatı verdi",
+    "u": "https://www.gazetearena.com/bakan-ciftci-mucurdaki-memur-alimi-iddialarini-inceletme-talimati-verdi",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T21:49:00+03:00",
+    "desc": "İçişleri Bakanı Mustafa Çiftçi, Kırşehir'in Mucur Belediyesindeki memur alımına ilişkin iddiaların incelenmesi için talimat verdi. Çiftçi, yüksek puanlı adayların başvurularının reddedilme gerekçelerinin tek tek araştırılacağını ve mevzuata aykırı işlem tespit edilmesi halinde gereğinin yapılacağını bildirdi.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/bakan-ciftci-mucurdaki-memur-alimi-iddialarini-inceletme-talimati-verdi.jpg",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTNDdnFhZTZFNU5OQkJZaUpUUEhVZlIzZmRZRFlxYzEwVWRfdVd0eUZaTUVpUnljSmMxM2VQWDYybFMyWmkyWnpERlZqc3VaNGlaUmZaZlk4N3UwYnltQlA5bzRZVUFHelh2a0dWa0YzWXpBY1IzemxmcF9lYkxyN0tVeXpuTFRmUzBvTzRjaVVKc1ZYS3JTYUpYbkpfWXAzeGfSAZwBQVVfeXFMTVByQ3hLV1NwTi1LOTRmcXk0QUpKT3UydEQxOFp4cmJmNGJLeWFmanFPb3RjLTl1clRXd3ZCTi1yWWstbk9BSnZtclhiWnZ2MTF1VW12SjZEM3pFbVZXWUFIYTFGaGhtZi1pSTlPdzVHVGpfb3JuVVFPQWJXbEViendSZDBfaVp3YUtzY0x5YkxpVzRaaUV1OEdQYmk3?oc=5",
+    "t": "Samsun'da 17 yaşındaki çocuk evinin önünde silahlı saldırıda bacağından yaralandı - Son Dakika",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTNDdnFhZTZFNU5OQkJZaUpUUEhVZlIzZmRZRFlxYzEwVWRfdVd0eUZaTUVpUnljSmMxM2VQWDYybFMyWmkyWnpERlZqc3VaNGlaUmZaZlk4N3UwYnltQlA5bzRZVUFHelh2a0dWa0YzWXpBY1IzemxmcF9lYkxyN0tVeXpuTFRmUzBvTzRjaVVKc1ZYS3JTYUpYbkpfWXAzeGfSAZwBQVVfeXFMTVByQ3hLV1NwTi1LOTRmcXk0QUpKT3UydEQxOFp4cmJmNGJLeWFmanFPb3RjLTl1clRXd3ZCTi1yWWstbk9BSnZtclhiWnZ2MTF1VW12SjZEM3pFbVZXWUFIYTFGaGhtZi1pSTlPdzVHVGpfb3JuVVFPQWJXbEViendSZDBfaVp3YUtzY0x5YkxpVzRaaUV1OEdQYmk3?oc=5",
+    "src": "Son Dakika",
+    "d": "2027-01-01T18:47:47+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeURWLW9seHgyRXJ1WkJqajg2YnhUUTM0alNHTmx5bVJ5R2RESTVOd3oyalMySWxoNUlDT3F5SGtBa1Z0UHZYMW8tTU9OdVp3MjdHTlJzcEZTQ0dSV3JTTE5DUWF5UUVtZkFESmtPak0wcWpiQXBEaE9FZFhBOEVtTm1nbkVSaTJNSTBTcFJuVEJBQkw1aGxTT1FwSGpJMFVFNGhMalk0bDY3ZTBvLUx6aVBDTjFrejhuVU9RbnhpRkxDa1FVUlMyVWtadUh4YmdHOFJxNzFHN0M?oc=5",
+    "t": "Samsun'da evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı - Habertürk",
+    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeURWLW9seHgyRXJ1WkJqajg2YnhUUTM0alNHTmx5bVJ5R2RESTVOd3oyalMySWxoNUlDT3F5SGtBa1Z0UHZYMW8tTU9OdVp3MjdHTlJzcEZTQ0dSV3JTTE5DUWF5UUVtZkFESmtPak0wcWpiQXBEaE9FZFhBOEVtTm1nbkVSaTJNSTBTcFJuVEJBQkw1aGxTT1FwSGpJMFVFNGhMalk0bDY3ZTBvLUx6aVBDTjFrejhuVU9RbnhpRkxDa1FVUlMyVWtadUh4YmdHOFJxNzFHN0M?oc=5",
+    "src": "Habertürk",
+    "d": "2027-01-01T18:45:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZjFKamUzVUJZVE5YRVRlQjU1eWdRdXNMWVhGR1IzYTY3VmtsM1VXUzYtaEM4RVJSSkNSNjFGZjMwd0k1RVJrdE5ncXhiZjJEemhKOF80RHJ3UnkyeVRadDdlSnE0cDZEak14RjRtTGx4dFViakZCbzdubFE3WUJFRGRtcVBKRzNHT2FCakFKV29neEEzNmZDTnlSZmI0Q003dWwtbi1tSE1nUFE1X05ZUTNTRmRfcm5lX1HSAVdBVV95cUxNcEhxQ1BicVVJLU9NSXoxSE15bmNvaUlRekR4c3RVc0c1NEJXZnVYQlV6ZGl4Q2JHRFVpLUctcGFlMVFSVW43VlRXakdSU1FwdmEzT1ZHQUU?oc=5",
+    "t": "Samsun İlkadım'da Ev Önünde Silahlı Saldırıya Uğrayan 17 Yaşındaki Çocuk Yaralandı - Mersin Haber",
+    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZjFKamUzVUJZVE5YRVRlQjU1eWdRdXNMWVhGR1IzYTY3VmtsM1VXUzYtaEM4RVJSSkNSNjFGZjMwd0k1RVJrdE5ncXhiZjJEemhKOF80RHJ3UnkyeVRadDdlSnE0cDZEak14RjRtTGx4dFViakZCbzdubFE3WUJFRGRtcVBKRzNHT2FCakFKV29neEEzNmZDTnlSZmI0Q003dWwtbi1tSE1nUFE1X05ZUTNTRmRfcm5lX1HSAVdBVV95cUxNcEhxQ1BicVVJLU9NSXoxSE15bmNvaUlRekR4c3RVc0c1NEJXZnVYQlV6ZGl4Q2JHRFVpLUctcGFlMVFSVW43VlRXakdSU1FwdmEzT1ZHQUU?oc=5",
+    "src": "Mersin Haber",
+    "d": "2027-01-01T18:44:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsuncanlihaber.com/samsunda-evinin-onunde-silahli-saldiriya-ugrayan-17-yasindaki-cocuk-yaralandi",
+    "t": "Samsun'da evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı",
+    "u": "https://www.samsuncanlihaber.com/samsunda-evinin-onunde-silahli-saldiriya-ugrayan-17-yasindaki-cocuk-yaralandi",
+    "src": "Samsun Canlı Haber",
+    "d": "2027-01-01T21:44:00+03:00",
+    "desc": "Samsun'da evinin önünde silahlı saldırıya uğrayan 17 yaşındaki çocuk yaralandı.",
+    "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2027/01/agency/iha/samsunda-evinin-onunde-silahli-saldiriya-ugrayan-17-yasindaki-cocuk-yaralandi.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/samsunda-2027-yili-toplu-tasima-ucretleri",
+    "t": "Samsun'da 2027 yılı toplu taşıma ücretleri",
+    "u": "https://www.samsungazetesi.com/samsunda-2027-yili-toplu-tasima-ucretleri",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T21:43:00+03:00",
+    "desc": "SAMSUN HABER... Samsun'da 2027 yılına girilmesiyle tramvay, belediye otobüsü ve dolmuş ücretleri merak konusu oldu. İşte son açıklanan ulaşım tarifesi.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsunda-2027-toplu-tasima-ucretleri.webp",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ydzFXeXJOWWJjeG1pckpXeTAzZ3NhM3AtV0xGRHE2N0l4RkhfU0RWWVBpY3JZNjhhckZYNWcwZ3BLUG1ObjNQSWdnaHExc2lfX1c3VGhjS0pnVHN6eklseFFfdUtydkxHWlFTN0FFRXhiT200aWZweERSMHA?oc=5",
+    "t": "Samsun 2027 toplu taşıma, tramvay ve dolmuş ücretleri - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ydzFXeXJOWWJjeG1pckpXeTAzZ3NhM3AtV0xGRHE2N0l4RkhfU0RWWVBpY3JZNjhhckZYNWcwZ3BLUG1ObjNQSWdnaHExc2lfX1c3VGhjS0pnVHN6eklseFFfdUtydkxHWlFTN0FFRXhiT200aWZweERSMHA?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T18:43:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Sağlık"
+  },
+  {
+    "id": "https://www.hedefhalk.com/samkart-nasil-alinir-samsunda-2027-ogrenci-ve-tam-kart-ucretleri",
+    "t": "Samkart nasıl alınır? Samsun'da 2027 öğrenci ve tam kart ücretleri",
+    "u": "https://www.hedefhalk.com/samkart-nasil-alinir-samsunda-2027-ogrenci-ve-tam-kart-ucretleri",
+    "src": "Hedef Halk",
+    "d": "2027-01-01T21:39:00+03:00",
+    "desc": "Samsun'da Samkart nasıl alınır, öğrenci kartı için hangi belgeler gerekli? İşte 2027 Samkart ücretleri, vizeleme işlemleri ve başvuru merkezleri.",
+    "img": "https://hedefhalkcom.teimg.com/crop/1280x720/hedefhalk-com/uploads/2027/01/samkart-nereden-alinir.jpg",
+    "kat": "Eğitim"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSC1xaFRIanEzQjZOdlVZdkJ6MjVVa3ozR2dlZy1NdHMxN0J4U1BIeDJjUjBEeXVvMGxGenRvZzlBc2xfdjY5MnBRNWhPbUVudndhcXJTeVJoNXhVLUdTa0ZMLXo3RFF2RU15anJvWGVxN1hKbzduOG16ckFjN2VIbnpjRUU4Y0RYZHdJQ1Y4cWIyQ1Q3V1VKZWZzLWtGdEVzczZfLVYtcklqUQ?oc=5",
+    "t": "Samsun Valisi Orhan Tavlı, yılbaşı güvenlik tedbirlerini denetledi - Kızılırmak Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSC1xaFRIanEzQjZOdlVZdkJ6MjVVa3ozR2dlZy1NdHMxN0J4U1BIeDJjUjBEeXVvMGxGenRvZzlBc2xfdjY5MnBRNWhPbUVudndhcXJTeVJoNXhVLUdTa0ZMLXo3RFF2RU15anJvWGVxN1hKbzduOG16ckFjN2VIbnpjRUU4Y0RYZHdJQ1Y4cWIyQ1Q3V1VKZWZzLWtGdEVzczZfLVYtcklqUQ?oc=5",
+    "src": "Kızılırmak Gazetesi",
+    "d": "2027-01-01T18:34:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://www.hedefhalk.com/samsunda-evde-bakimdan-saglik-hizmetlerine-iste-rakamlar",
+    "t": "Samsun'da evde bakımdan sağlık hizmetlerine: İşte rakamlar",
+    "u": "https://www.hedefhalk.com/samsunda-evde-bakimdan-saglik-hizmetlerine-iste-rakamlar",
+    "src": "Hedef Halk",
+    "d": "2027-01-01T21:28:00+03:00",
+    "desc": "Samsun Büyükşehir Belediye Başkanı Halit Doğan, 98 bin 642 yaşlı ve 58 bin 300 özel gereksinimli bireye sosyal belediyecilik kapsamında destek sağlandığını açıkladı.",
+    "img": "https://hedefhalkcom.teimg.com/crop/1280x720/hedefhalk-com/uploads/2027/01/samsun-nefes-projesi.jpg",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/samsunsporda-transfer-hareketliligi-ertan-suzgun-3-isim-verdi",
+    "t": "Samsunspor'da transfer hareketliliği! Ertan Süzgün 3 isim verdi",
+    "u": "https://www.samsungazetesi.com/samsunsporda-transfer-hareketliligi-ertan-suzgun-3-isim-verdi",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T21:27:00+03:00",
+    "desc": "SAMSUNSPOR HABER... Gazeteci Ertan Süzgün, Samsunspor'un transfer gündemindeki Vitor Carvalho, Arda Kızıldağ ve Taha Şahin hakkında dikkat çeken açıklamalarda bulundu.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/ertan-suzgunden-samsunspor-icin-3-transfer-iddiasi-1280x721.jpg",
+    "kat": "Spor"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1p0VTctQkgzNG9CWU50WlpBektRRmVfZEt3eXlDVnRPcmtzaFpDTzcwZjhXRFNUQ1ZYQk00UzJTZUpJM3NxRXVubE1LNEItTXE4OHJHYWN6VWRCdGJFZHZHOWtYRWpneVpGMmljWFVYaS00ajgwUXVXSXZSOGJKVUk4SUhGZ1J0THJLX0kwWGRMUXRfVFVn?oc=5",
+    "t": "Samsunspor'da transfer iddiası! \"Biri bitti, biri bitiyor\" - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQ1p0VTctQkgzNG9CWU50WlpBektRRmVfZEt3eXlDVnRPcmtzaFpDTzcwZjhXRFNUQ1ZYQk00UzJTZUpJM3NxRXVubE1LNEItTXE4OHJHYWN6VWRCdGJFZHZHOWtYRWpneVpGMmljWFVYaS00ajgwUXVXSXZSOGJKVUk4SUhGZ1J0THJLX0kwWGRMUXRfVFVn?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T18:27:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Spor"
+  },
+  {
+    "id": "https://www.hedefhalk.com/samsunun-17-ilcesinde-altyapi-seferberligi-iste-calismalar",
+    "t": "Samsun'un 17 ilçesinde altyapı seferberliği: İşte çalışmalar",
+    "u": "https://www.hedefhalk.com/samsunun-17-ilcesinde-altyapi-seferberligi-iste-calismalar",
+    "src": "Hedef Halk",
+    "d": "2027-01-01T21:23:00+03:00",
+    "desc": "Samsun Büyükşehir Belediye Başkanı Halit Doğan, SASKİ tarafından 17 ilçede toplam 3 milyon 455 bin 112 metre altyapı hattının tamamlandığını açıkladı.",
+    "img": "https://hedefhalkcom.teimg.com/crop/1280x720/hedefhalk-com/uploads/2026/12/samsunda-saskiden-17-ilcesinde-altyapi-calismasi-2-1024x576.JPG",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://www.gazetearena.com/galatasaray-ve-fenerbahce-5er-mac-seyircisiz-oynayacak",
+    "t": "Galatasaray ve Fenerbahçe 5'er maç seyircisiz oynayacak",
+    "u": "https://www.gazetearena.com/galatasaray-ve-fenerbahce-5er-mac-seyircisiz-oynayacak",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T21:18:00+03:00",
+    "desc": "Türkiye Basketbol Federasyonu Disiplin Kurulu, Galatasaray ile Fenerbahçe arasında oynanan Türkiye Kupası finalinde yaşanan olaylara ilişkin iki kulübe 5'er maç seyircisiz oynama ve toplam 9 milyon 50 bin TL para cezası verdi.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/galatasaray-ve-fenerbahce-5er-mac-seyircisiz-oynayacak.jpg",
+    "kat": "Spor"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/samsun-emniyetinden-suruculere-emniyet-kemeri-uyarisi",
+    "t": "Samsun Emniyetinden sürücülere emniyet kemeri uyarısı!",
+    "u": "https://www.samsungazetesi.com/samsun-emniyetinden-suruculere-emniyet-kemeri-uyarisi",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T21:06:00+03:00",
+    "desc": "SAMSUN HABER... Samsun İl Emniyet Müdürlüğü, trafik güvenliğine dikkat çekerek mesafe ne kadar kısa olursa olsun emniyet kemeri takılması gerektiğini hatırlattı.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsun-emniyetinden-emniyet-kemeri-uyarisi.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1pyVlFoZ0VOUG5UbG1UTC1FVEl1M3RSVmJNal9mbmFQV3k0UzNjTENmTG5iTTl3c09RVFdFUjBsbUZHVGViTXVGMXF5OVJMOHF2MkdxV0M2dUl0Z0JBS25kTXZNcGlrSmdpLW9qdFFScFk0NUFTeGJmX1dOU3FlUlZ2MmtLQ3pqd3VyNg?oc=5",
+    "t": "Samsun Emniyetinden sürücülere emniyet kemeri uyarısı! - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU1pyVlFoZ0VOUG5UbG1UTC1FVEl1M3RSVmJNal9mbmFQV3k0UzNjTENmTG5iTTl3c09RVFdFUjBsbUZHVGViTXVGMXF5OVJMOHF2MkdxV0M2dUl0Z0JBS25kTXZNcGlrSmdpLW9qdFFScFk0NUFTeGJmX1dOU3FlUlZ2MmtLQ3pqd3VyNg?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T18:06:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Asayiş"
+  },
+  {
+    "id": "https://www.gazetearena.com/bassavciliktan-fatma-betul-sayan-kaya-aciklamasi",
+    "t": "Başsavcılıktan Fatma Betül Sayan Kaya açıklaması",
+    "u": "https://www.gazetearena.com/bassavciliktan-fatma-betul-sayan-kaya-aciklamasi",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T20:58:00+03:00",
+    "desc": "İstanbul Cumhuriyet Başsavcılığı, fon soruşturması kapsamında ev hapsinde bulunan Fatma Betül Sayan Kaya'nın adli kontrol tedbirini ihlal ederek alışveriş merkezine gittiği yönündeki iddiaları yalanladı.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/fatma-betul.jpg",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://www.samsunhaber.com/iki-genc-futbolcu-kazada-hayatini-kaybetti",
+    "t": "iki genç futbolcu kazada hayatını kaybetti",
+    "u": "https://www.samsunhaber.com/iki-genc-futbolcu-kazada-hayatini-kaybetti",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T20:57:00+03:00",
+    "desc": "Denizli'nin Acıpayam ilçesinde otomobilin ağaca çarpması sonucu hayatını kaybeden 22 yaşındaki Ramazan Akadar ve 20 yaşındaki Muhammed Enes Akgün'ün cenazeleri, memleketleri Manisa'nın Akhisar ilçesinde gözyaşları arasında toprağa verildi.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/3-534.jpg",
+    "kat": "Spor"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/samsunun-gecmisten-gunumuze-eski-mahalle-isimleri",
+    "t": "Samsun'un geçmişten günümüze eski mahalle isimleri",
+    "u": "https://www.samsungazetesi.com/samsunun-gecmisten-gunumuze-eski-mahalle-isimleri",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T20:52:00+03:00",
+    "desc": "SAMSUN HABER... Samsun'un geçmişten günümüze ulaşan mahalle isimleri, kentin tarihine, yerleşim düzenine, kültürel mirasına ve eski yaşamına ışık tutuyor.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsunun-eski-mahalle-isimleri-1280x720.jpg",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTBhM2Z4MWJLM0NaRlZ2Tld3QThMX3VWUFpqTkxqQzJCakppMnF2ZDlBMzFiV00yTkJlbFQybXdWLXA0eUZkTTNSaEh4b2RzQk5ic3dIX0NVYTI3WkNpb2RWeFJqVnVXaUtuSm5lT1dCLXFLUmVad05reERDSGgyU1dadTdNXzg?oc=5",
+    "t": "Samsun'un geçmişten günümüze eski mahalle isimleri - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYTBhM2Z4MWJLM0NaRlZ2Tld3QThMX3VWUFpqTkxqQzJCakppMnF2ZDlBMzFiV00yTkJlbFQybXdWLXA0eUZkTTNSaEh4b2RzQk5ic3dIX0NVYTI3WkNpb2RWeFJqVnVXaUtuSm5lT1dCLXFLUmVad05reERDSGgyU1dadTdNXzg?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T17:52:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://www.samsunhaber.com/enerji-ve-tabii-kaynaklar-bakanligi-152-daimi-isci-alimi-yapacak",
+    "t": "Enerji ve Tabii Kaynaklar Bakanlığı, 152 daimi işçi alımı yapacak",
+    "u": "https://www.samsunhaber.com/enerji-ve-tabii-kaynaklar-bakanligi-152-daimi-isci-alimi-yapacak",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T20:49:00+03:00",
+    "desc": "Enerji ve Tabii Kaynaklar Bakanlığı, BOTAŞ bünyesinde istihdam edilmek üzere 152 daimi işçi alımı gerçekleştirileceğini duyurdu.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/3-533.jpg",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://www.gazetearena.com/abdde-siber-saldiri-alarmi",
+    "t": "ABD'de siber saldırı alarmı",
+    "u": "https://www.gazetearena.com/abdde-siber-saldiri-alarmi",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T20:38:00+03:00",
+    "desc": "ABD'de kamu kurumlarını hedef alan siber tehdit ve saldırılar nedeniyle Maryland, Missouri, Kansas, Wyoming ve Virginia eyaletlerinde olağanüstü hal ilan edildi.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/abdde-5-eyalet-siber-saldirilar-nedeniyle-ohal-ilan-etti.jpg",
+    "kat": "Asayiş"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZzVzeWxQckZPSmg5d19tZjhtNUxfcDVqVkJMTXBBWHdKQk9jNExHTWtaeEp6VkhUQ1N0cHdSTy1icEFmLXdlWHMxekRuelFQYzBFTmk2VmxIRjFqWmtJbkNOMUU4dDlzaHVCcVNrS2JsNUVtS05sOWNmb3RWcWNLWEhrTXZXdEYxRFlZNkxzaUt5OHBPaEY3QWNZOWpLaDJUNHNLTmtyS0UzclJ6bFFlVXdIZFd1X0RHdVlnTFREMC1MekJMVXNhdg?oc=5",
+    "t": "Samsun'daki Silahlı Saldırıda Bir Kişi Ölmüş, 5 Kişi Yaralanmıştı: Dehşet Anları Kamerada - Gerçek Gündem",
+    "u": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZzVzeWxQckZPSmg5d19tZjhtNUxfcDVqVkJMTXBBWHdKQk9jNExHTWtaeEp6VkhUQ1N0cHdSTy1icEFmLXdlWHMxekRuelFQYzBFTmk2VmxIRjFqWmtJbkNOMUU4dDlzaHVCcVNrS2JsNUVtS05sOWNmb3RWcWNLWEhrTXZXdEYxRFlZNkxzaUt5OHBPaEY3QWNZOWpLaDJUNHNLTmtyS0UzclJ6bFFlVXdIZFd1X0RHdVlnTFREMC1MekJMVXNhdg?oc=5",
+    "src": "Gerçek Gündem",
+    "d": "2027-01-01T17:35:26+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Asayiş"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/samsunda-koy-pazarlari-hangi-gun-kuruluyor",
+    "t": "Samsun'da köy pazarları hangi gün kuruluyor?",
+    "u": "https://www.samsungazetesi.com/samsunda-koy-pazarlari-hangi-gun-kuruluyor",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T20:31:00+03:00",
+    "desc": "SAMSUN HABER... Samsun'da yöresel ürünlerin ve mevsimlik sebze ile meyvelerin satışa sunulduğu köy pazarlarının kuruluş günleri vatandaşlar tarafından merak ediliyor.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsunda-koy-pazarlari-hangi-gun-kuruluyor-1280x720.jpg",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5maVFDSnVUdWVOVjVLU1ZfYkhfNUl0ZUY1VXIyYnRjOUdWTE05OTRBbjVqRnp1WF91SHpKS1AtU2xQWExmT0tnb0VCZG9NSFZ0WnVJUllJSGVMb1plS2YwVFM5RDdYOEp6Z0szamwxcFBJMjJEalRWUjl6ZVh4UQ?oc=5",
+    "t": "Samsun'da köy pazarları hangi gün kuruluyor? - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5maVFDSnVUdWVOVjVLU1ZfYkhfNUl0ZUY1VXIyYnRjOUdWTE05OTRBbjVqRnp1WF91SHpKS1AtU2xQWExmT0tnb0VCZG9NSFZ0WnVJUllJSGVMb1plS2YwVFM5RDdYOEp6Z0szamwxcFBJMjJEalRWUjl6ZVh4UQ?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T17:31:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://www.gazetearena.com/diyanetin-2024-2028-stratejik-plani-guncellendi",
+    "t": "Diyanet'in 2024-2028 Stratejik Planı güncellendi",
+    "u": "https://www.gazetearena.com/diyanetin-2024-2028-stratejik-plani-guncellendi",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T20:31:00+03:00",
+    "desc": "Diyanet İşleri Başkanlığının güncellenen stratejik planında, dini istismar eden yapı ve oluşumlara karşı toplumun bilinçlendirilmesi, din hizmetlerinin niteliğinin artırılması, Kudüs meselesinin çok boyutlu ele alınması ve şiddet, mezhepçilik ile ırkçılık söylemlerine karşı mücadele edilmesi hedeflendi.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/diyanetin-2024-2028-stratejik-plani-guncellendi.jpg",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://www.gazetearena.com/1-ocak-2027-on-numara-sonuclari-aciklandi",
+    "t": "1 Ocak 2027 On Numara sonuçları açıklandı",
+    "u": "https://www.gazetearena.com/1-ocak-2027-on-numara-sonuclari-aciklandi",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T20:14:00+03:00",
+    "desc": "On Numara'nın 1 Ocak 2027 tarihli yılın ilk çekilişinde kazanan numaralar belli oldu. Çekilişte 10 bilen 2 kişi, kişi başı 593 bin 865 TL ikramiye kazandı.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/on-numara-sanuclari.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/baskan-halit-dogan-17-ilcemizde-gonullere-giden-yollar-yaptik",
+    "t": "Başkan Halit Doğan: \"17 ilçemizde gönüllere giden yollar yaptık\"",
+    "u": "https://www.samsungazetesi.com/baskan-halit-dogan-17-ilcemizde-gonullere-giden-yollar-yaptik",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T20:02:00+03:00",
+    "desc": "SAMSUN HABER... Samsun Büyükşehir Belediye Başkanı Halit Doğan, göreve geldiği günden bu yana 17 ilçede 1 milyon 813 bin 725 metre yolun hizmete sunulduğunu açıkladı.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/halit-dogan-samsunda-yol-calismalarinin-bilancosunu-acikladi.webp",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNHA0MnpGV1R3d1VoOUZuWnlaNnFOeXFwaGtaTXRrNUZ6Vml4QkNkaUhtemNCN18zQ2JLdUxOb2RhUDU5NUdjX1I4d2pYWjdfRVZXVDV6WW00cklrajFRamRGdWhZd1RoZ295bG9NNTQzaXVIalJ0Y0NZNmRpUzIxVy0yWTZBMU9mRENPN3VicXhET2liZ1ViQ2IycHdBWjJMYXR4Nk9kUQ?oc=5",
+    "t": "Samsun’da kontrolden çıkarak refüje çıkan otomobilin sürücüsü yaralandı - Samsun Haber",
+    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNHA0MnpGV1R3d1VoOUZuWnlaNnFOeXFwaGtaTXRrNUZ6Vml4QkNkaUhtemNCN18zQ2JLdUxOb2RhUDU5NUdjX1I4d2pYWjdfRVZXVDV6WW00cklrajFRamRGdWhZd1RoZ295bG9NNTQzaXVIalJ0Y0NZNmRpUzIxVy0yWTZBMU9mRENPN3VicXhET2liZ1ViQ2IycHdBWjJMYXR4Nk9kUQ?oc=5",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T16:57:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsunhaber.com/video/samsunda-kontrolden-cikarak-refuje-cikan-otomobilin-surucusu-yaralandi",
+    "t": "Samsun’da kontrolden çıkarak refüje çıkan otomobilin sürücüsü yaralandı",
+    "u": "https://www.samsunhaber.com/video/samsunda-kontrolden-cikarak-refuje-cikan-otomobilin-surucusu-yaralandi",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T19:57:00+03:00",
+    "desc": "Samsun’un İlkadım ilçesinde kontrolden çıkarak refüje çıkan otomobilin sürücüsü yaralandı.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/1-832.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.gazetearena.com/canikte-5-aracli-zincirleme-kaza-yaralilar-var",
+    "t": "Canik'te 5 araçlı zincirleme kaza: Yaralılar var",
+    "u": "https://www.gazetearena.com/canikte-5-aracli-zincirleme-kaza-yaralilar-var",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T19:53:00+03:00",
+    "desc": "Samsun'un Canik ilçesinde 4 otomobil ve 1 hafif ticari aracın karıştığı zincirleme trafik kazasında 3 kişi yaralandı. Sürücülerden birinin alkollü olduğu öğrenildi.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/5-aracin-karistigi-kazada-alkollu-surucu-iddiasi.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsunhaber.com/samsunda-5-aracli-zincirleme-kaza-3-yarali",
+    "t": "Samsun’da 5 araçlı zincirleme kaza: 3 yaralı",
+    "u": "https://www.samsunhaber.com/samsunda-5-aracli-zincirleme-kaza-3-yarali",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T19:50:00+03:00",
+    "desc": "Samsun’un Canik ilçesinde 5 aracın karıştığı zincirleme trafik kazasında 3 kişi yaralandı.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/4-357.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsunhaber.com/samsunda-kontrolden-cikarak-refuje-cikan-otomobilin-surucusu-yaralandi",
+    "t": "Samsun’da  kontrolden çıkarak  refüje çıkan  otomobilin  sürücüsü  yaralandı",
+    "u": "https://www.samsunhaber.com/samsunda-kontrolden-cikarak-refuje-cikan-otomobilin-surucusu-yaralandi",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T19:46:00+03:00",
+    "desc": "Samsun’un İlkadım ilçesinde kontrolden çıkarak refüje çıkan otomobilin sürücüsü yaralandı.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/1-832.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.gazetearena.com/tasacak-bu-deniz-45-bolum-canli-izle",
+    "t": "Taşacak Bu Deniz 45. bölüm canlı izle!",
+    "u": "https://www.gazetearena.com/tasacak-bu-deniz-45-bolum-canli-izle",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T19:46:00+03:00",
+    "desc": "TRT 1'in sevilen dizisi Taşacak Bu Deniz, 1 Ocak 2027 Cuma akşamı 45. bölümüyle ekranlara geliyor. Saat 20.00'de başlayacak yeni bölümde Eleni'nin mahkeme süreci, Adil ve Esme'nin Timur'a karşı hamlesi ve Oruç'un silahını Timur'a doğrultması dikkat çekecek.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2026/12/tasacak-bu-deniz-44-bolum-canli-izle.jpg",
+    "kat": "Asayiş"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MSTN0aldQWTloTUtPTTJoZTBEM0pxUkhDX2EzTHVhUGEyRnh3aE9lZEFGNlo2ZTQzSVlrYS0wTUZCRUVpWEc4ZzdJaEJCSzFLMnJoWF9TeDQxbzZvTkdzSE9UQmVldzliNEZyN2txU2NCMlVuSThDVENFU3I?oc=5",
+    "t": "Samsunspor’da kamp başladı! Transferler nerede? - Samsun Haber",
+    "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MSTN0aldQWTloTUtPTTJoZTBEM0pxUkhDX2EzTHVhUGEyRnh3aE9lZEFGNlo2ZTQzSVlrYS0wTUZCRUVpWEc4ZzdJaEJCSzFLMnJoWF9TeDQxbzZvTkdzSE9UQmVldzliNEZyN2txU2NCMlVuSThDVENFU3I?oc=5",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T16:42:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Spor"
+  },
+  {
+    "id": "https://www.samsunhaber.com/samsunsporda-kamp-basladi-transferler-nerede",
+    "t": "Samsunspor’da kamp başladı! Transferler nerede?",
+    "u": "https://www.samsunhaber.com/samsunsporda-kamp-basladi-transferler-nerede",
+    "src": "Samsun Haber",
+    "d": "2027-01-01T19:42:00+03:00",
+    "desc": "Samsunspor Başkanı Yüksel Yıldırım’ın yeni transferlerin Antalya kampına yetiştirileceğini açıklamasına rağmen, kırmızı-beyazlı ekip kampın ilk gününe henüz resmi bir transfer açıklaması yapmadan girdi. Gözler şimdi Samsunspor yönetimine çevrildi.",
+    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2027/01/1-831.jpg",
+    "kat": "Spor"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/samsunda-5-arac-birbirine-girdi-3-yarali",
+    "t": "Samsun'da 5 araç birbirine girdi! 3 yaralı",
+    "u": "https://www.samsungazetesi.com/samsunda-5-arac-birbirine-girdi-3-yarali",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T19:37:00+03:00",
+    "desc": "SAMSUN HABER... Samsun'un Canik ilçesinde 5 aracın karıştığı zincirleme trafik kazasında 3 kişi yaralanırken sürücülerden birinin alkollü olduğu öğrenildi.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsun-canikte-5-aracli-zincirleme-kaza-1-560x315.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41akVHa2c2S1ZVZHEtekJkMkl3bE1rZ0M5cXpwbDlycFhRS1NTcW5oTnFadU5mSU1sY0k0Wm1KdG1ZVXItVDQ4bmNpaWlfbHNYZlV5dVp0ZklwQ2REang5dkcyWi1JNVpBWnM2UUVBMnFRRHZWaEo0SG42SQ?oc=5",
+    "t": "Samsun Canik'te 5 araçlı zincirleme kaza: 3 yaralı - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE41akVHa2c2S1ZVZHEtekJkMkl3bE1rZ0M5cXpwbDlycFhRS1NTcW5oTnFadU5mSU1sY0k0Wm1KdG1ZVXItVDQ4bmNpaWlfbHNYZlV5dVp0ZklwQ2REang5dkcyWi1JNVpBWnM2UUVBMnFRRHZWaEo0SG42SQ?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T16:37:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.gazetegercek.com.tr/samsunda-zincirleme-kaza-5-arac-birbirine-girdi-3-yarali/248892",
+    "t": "Samsun’da zincirleme kaza! 5 araç birbirine girdi! 3 yaralı",
+    "u": "https://www.gazetegercek.com.tr/samsunda-zincirleme-kaza-5-arac-birbirine-girdi-3-yarali/248892",
+    "src": "Gazete Gerçek",
+    "d": "2027-01-01T19:29:51+03:00",
+    "desc": "Samsun’un Canik ilçesinde zincirleme trafik kazası meydana geldi. Kazada, 5 araç birbirine girerken 3 kişi yaralandı.",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV09VdzZVbzlrSlRRUGs1UXd4NEU1emVXV3ZwSjI4TWtDMHdyN0gwS2JGTzdzQi1MaDhOSFBCRXktajlWUTA1aUVNdG1ITGFPd0lKMjRpZHVSVko2TXIteFFtTl9FcTJ5N3g1bzZQRG1jXzFCeExsNVhEaGYzMUJvZkpKZmRDNE4yMjlhWmF0M0REYldWdjZZ?oc=5",
+    "t": "Bafra Ziraat Odası’nda seçim heyecanı: İki aday sahaya çıktı - Bölgenin Sesi Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPV09VdzZVbzlrSlRRUGs1UXd4NEU1emVXV3ZwSjI4TWtDMHdyN0gwS2JGTzdzQi1MaDhOSFBCRXktajlWUTA1aUVNdG1ITGFPd0lKMjRpZHVSVko2TXIteFFtTl9FcTJ5N3g1bzZQRG1jXzFCeExsNVhEaGYzMUJvZkpKZmRDNE4yMjlhWmF0M0REYldWdjZZ?oc=5",
+    "src": "Bölgenin Sesi Gazetesi",
+    "d": "2027-01-01T16:28:15+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmVOWHBaWU5fYkhOV0RTQ3pBZmFnZzk3bkNDZ0p1ZXNzaEswUmdweDlSN1dfRVdOSkUweDdxcGZ4Q3kxcExDTzZZN2ttdXowa0dWdTMxZGhuOWFRcGZUQVV5d2p5RW0xNWJFd3Z2UFlwdHJUWDdYUXhhTS1WNDZkeWgwbTlMYzNaZ1JJald0Y1RTQdIBlAFBVV95cUxOelNEcGdGbzY5VzZkRVZjQTBFN0p3M2xXNFRSRDlxSUJSU01IQWgyT05kLTJoX0NTX01CbjhCSDFJeWxqcmYzOGpfZVJOMTBYdkJwOWZFTDRIVUtoYnVuVFEyN3VRRWJTcEl1dFVDRkFYeUI5RTMyQVBia2RlaTUweE5xdVdFbWpiWVRtWlpjcHd4blJw?oc=5",
+    "t": "﻿Samsun'da 5 araçlı zincirleme kaza: 3 yaralı - STAR - Haberler",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZmVOWHBaWU5fYkhOV0RTQ3pBZmFnZzk3bkNDZ0p1ZXNzaEswUmdweDlSN1dfRVdOSkUweDdxcGZ4Q3kxcExDTzZZN2ttdXowa0dWdTMxZGhuOWFRcGZUQVV5d2p5RW0xNWJFd3Z2UFlwdHJUWDdYUXhhTS1WNDZkeWgwbTlMYzNaZ1JJald0Y1RTQdIBlAFBVV95cUxOelNEcGdGbzY5VzZkRVZjQTBFN0p3M2xXNFRSRDlxSUJSU01IQWgyT05kLTJoX0NTX01CbjhCSDFJeWxqcmYzOGpfZVJOMTBYdkJwOWZFTDRIVUtoYnVuVFEyN3VRRWJTcEl1dFVDRkFYeUI5RTMyQVBia2RlaTUweE5xdVdFbWpiWVRtWlpjcHd4blJw?oc=5",
+    "src": "STAR - Haberler",
+    "d": "2027-01-01T16:28:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjhZbE1uUHRIQkFhY0twNUhsTFZVVW5udk81STFJeWJQRXB4UFZSNTlnejZsc252ellVbWlwQjFiekF4bUZtTVhXeVVHb3JCUUZWSDQ4bld2R2lfLW9Zc0dwTjA4OWR5d1paRWJsU3p3UldUNzhxN3p2eWNjWEtaMXhwVWZCemw4dGljWHRMMloyYkh3UUNmWVAzTXV0RGxCTEHSAZwBQVVfeXFMUG1Qb1FvY0RXZHdCTDVmMzY5bXdoV21Yd1Z1NXRCWGZMd18zeWQwekJmN0V0TGdlYXdEd3dVaHlqczZnTVctOUVtdUpSdXF3c0ZMZUIweHVEVURDTEdjaTRKdUxRR2FDSktMWkluemxuRFd6ajJPZEZyZnJlQlJwY0N5WGlQb0VxNzNqWm9OLVRpNDA0b0QxRzlXb3hC?oc=5",
+    "t": "Samsun Canik'te zincirleme kazaya 5 araç karıştı, 3 kişi yaralandı - Son Dakika",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUjhZbE1uUHRIQkFhY0twNUhsTFZVVW5udk81STFJeWJQRXB4UFZSNTlnejZsc252ellVbWlwQjFiekF4bUZtTVhXeVVHb3JCUUZWSDQ4bld2R2lfLW9Zc0dwTjA4OWR5d1paRWJsU3p3UldUNzhxN3p2eWNjWEtaMXhwVWZCemw4dGljWHRMMloyYkh3UUNmWVAzTXV0RGxCTEHSAZwBQVVfeXFMUG1Qb1FvY0RXZHdCTDVmMzY5bXdoV21Yd1Z1NXRCWGZMd18zeWQwekJmN0V0TGdlYXdEd3dVaHlqczZnTVctOUVtdUpSdXF3c0ZMZUIweHVEVURDTEdjaTRKdUxRR2FDSktMWkluemxuRFd6ajJPZEZyZnJlQlJwY0N5WGlQb0VxNzNqWm9OLVRpNDA0b0QxRzlXb3hC?oc=5",
+    "src": "Son Dakika",
+    "d": "2027-01-01T16:27:40+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb1RWVkIxeXZZVHcwUHpmOG1SRkZwZzdWa2ppemc5ZGpnTGxUREIwazRBQzNIN25fbUE3clA1SVdpU0o0MlZLU1FnSUlpSmZhSy1ZZXd0UUxXRWtSRVZmaUJnNGI0VzFzZ0o5d1YyU0tId1pTeGNTTHhBNnpEdTBua1lucmRGU194ZWNyakRNbTZXTVB6ZWVDTQ?oc=5",
+    "t": "Samsun’da 5 araçlı zincirleme kaza: 3 yaralı - İhlas Haber Ajansı",
+    "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNb1RWVkIxeXZZVHcwUHpmOG1SRkZwZzdWa2ppemc5ZGpnTGxUREIwazRBQzNIN25fbUE3clA1SVdpU0o0MlZLU1FnSUlpSmZhSy1ZZXd0UUxXRWtSRVZmaUJnNGI0VzFzZ0o5d1YyU0tId1pTeGNTTHhBNnpEdTBua1lucmRGU194ZWNyakRNbTZXTVB6ZWVDTQ?oc=5",
+    "src": "İhlas Haber Ajansı",
+    "d": "2027-01-01T16:25:51+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WOXI5Vm02eHJ6WThXNTUxelNhLWF0bXNhZHU1MnNFczlsd09yNm5CSGdIWlpBUHFCLVl3ZDUxeF9SVnZnQW15bzRBRUhwaHhYbk01YjlJWm5HcmViVk1PRWVoRFRzYXI3d2VuUXNqbk5sLUhDRGYtbQ?oc=5",
+    "t": "Samsun'da 5 araçlı zincirleme kaza: 3 yaralı - GazeteRize",
+    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5WOXI5Vm02eHJ6WThXNTUxelNhLWF0bXNhZHU1MnNFczlsd09yNm5CSGdIWlpBUHFCLVl3ZDUxeF9SVnZnQW15bzRBRUhwaHhYbk01YjlJWm5HcmViVk1PRWVoRFRzYXI3d2VuUXNqbk5sLUhDRGYtbQ?oc=5",
+    "src": "GazeteRize",
+    "d": "2027-01-01T16:25:51+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.samsuncanlihaber.com/samsunda-5-aracli-zincirleme-kaza-3-yarali",
+    "t": "Samsun'da 5 araçlı zincirleme kaza: 3 yaralı",
+    "u": "https://www.samsuncanlihaber.com/samsunda-5-aracli-zincirleme-kaza-3-yarali",
+    "src": "Samsun Canlı Haber",
+    "d": "2027-01-01T19:25:51+03:00",
+    "desc": "Samsun'un Canik ilçesinde 5 aracın karıştığı zincirleme trafik kazasında 3 kişi yaralandı.",
+    "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2027/01/agency/iha/samsunda-5-aracli-zincirleme-kaza-3-yarali.jpg",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblBBQnJjMEh6TFJ5Z1k1bW5VRmcxZE8tYjNvb0FtTEg1OU8zMnYtVmdJb0lseWZELXJHYTNKT3k5SDVJRWkxMWJ1TlpwZWRlVTU2ZmhyVVdyYk9fa1JsNVNaZTNmclV5RFZMQ1RXZW1WOGZQMkdQOUY5cUhXQmd2WXk4WlRDNkdKQ1NxM3NQQjF6QVcwdkZ1QWpLWWJyLVhLOU1j0gFXQVVfeXFMTl9QM3RvWnJlYjhqa0V3aWQyRWROV3pMLWgzWkJ5bWF2d0N1LW1LT1oxeVhrdjUzeURIc1loV3YzeHc3SnRvdm55TDNZSEtoS2s3MnhpLTRN?oc=5",
+    "t": "Samsun Canik'te 5 Araçlı Zincirleme Trafik Kazasında 3 Yaralı - Mersin Haber",
+    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOblBBQnJjMEh6TFJ5Z1k1bW5VRmcxZE8tYjNvb0FtTEg1OU8zMnYtVmdJb0lseWZELXJHYTNKT3k5SDVJRWkxMWJ1TlpwZWRlVTU2ZmhyVVdyYk9fa1JsNVNaZTNmclV5RFZMQ1RXZW1WOGZQMkdQOUY5cUhXQmd2WXk4WlRDNkdKQ1NxM3NQQjF6QVcwdkZ1QWpLWWJyLVhLOU1j0gFXQVVfeXFMTl9QM3RvWnJlYjhqa0V3aWQyRWROV3pMLWgzWkJ5bWF2d0N1LW1LT1oxeVhrdjUzeURIc1loV3YzeHc3SnRvdm55TDNZSEtoS2s3MnhpLTRN?oc=5",
+    "src": "Mersin Haber",
+    "d": "2027-01-01T16:25:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://www.gazetearena.com/bakanliktan-beyaz-et-aciklamasi",
+    "t": "Bakanlıktan beyaz et açıklaması",
+    "u": "https://www.gazetearena.com/bakanliktan-beyaz-et-aciklamasi",
+    "src": "Gazete Arena",
+    "d": "2027-01-01T19:25:00+03:00",
+    "desc": "Tavuk eti üreticilerinin 1 Ocak itibarıyla üretimi durdurma kararının ardından açıklama yapan Tarım ve Orman Bakanlığı, mevcut katılım düzeyinin beyaz et arzını etkilemesinin beklenmediğini belirterek vatandaşların tedarik konusunda endişe duymasını gerektiren bir durum olmadığını bildirdi.",
+    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2027/01/tarim-ve-orman-bakanligi-beyaz-et-aciklamasi.jpg",
+    "kat": "Siyaset"
+  },
+  {
+    "id": "https://www.samsungazetesi.com/meteoroloji-acikladi-samsunda-yarin-hava-nasil-olacak",
+    "t": "Meteoroloji açıkladı! Samsun'da yarın hava nasıl olacak?",
+    "u": "https://www.samsungazetesi.com/meteoroloji-acikladi-samsunda-yarin-hava-nasil-olacak",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T19:23:00+03:00",
+    "desc": "SAMSUN HABER... Meteorolojinin son tahminlerine göre Samsun'da 2 Ocak Cumartesi günü parçalı bulutlu hava etkili olurken sıcaklık 15 dereceye kadar yükselecek.",
+    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2026/08/samsunda-8-agustos-yarin-hava-nasil-olacak-1-1.png",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN29DQnBtMHUtX21oelEzcnVvaGE3ZFN6WmF3MEFGeEk2ei1CdTV1MEJubkZQZ2FBckhER1piSU1YZDVmUHZBU1E1ZnhqUUtoZGE1SVZoSjh5NG5XVTBCZEU1VldtTTBueEVsbzUzQzFCS21BYUhrNE1kZHgybkVDbWVTZEFFV3gxQUJEMg?oc=5",
+    "t": "Samsun 2 Ocak 2027 hava durumu - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQN29DQnBtMHUtX21oelEzcnVvaGE3ZFN6WmF3MEFGeEk2ei1CdTV1MEJubkZQZ2FBckhER1piSU1YZDVmUHZBU1E1ZnhqUUtoZGE1SVZoSjh5NG5XVTBCZEU1VldtTTBueEVsbzUzQzFCS21BYUhrNE1kZHgybkVDbWVTZEFFV3gxQUJEMg?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T16:23:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
+  },
+  {
     "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSGM4NmZSM3plQTd2R2toSGhJMjhGRHN4TWdsTnVET2tTLU5KSVUyR2VHUWlWd19aMFI3UllNNnFhMzROWmtVMFBSemh6UkkwWnBrSEhkUFBTVU1Od1VxUWNxWVJlRk1vLWhLSV9yVm5WVnNYYlZ0ZEE4enBPZUw5WXE2OHdhWS1acFpybVEwbUFtSWZrbERfeUZ4cmx6YUh4SWc?oc=5",
     "t": "Samsun'da elektrik trafosunun hali! Felaket geliyorum diyor! - Samsun Kent Haber",
     "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSGM4NmZSM3plQTd2R2toSGhJMjhGRHN4TWdsTnVET2tTLU5KSVUyR2VHUWlWd19aMFI3UllNNnFhMzROWmtVMFBSemh6UkkwWnBrSEhkUFBTVU1Od1VxUWNxWVJlRk1vLWhLSV9yVm5WVnNYYlZ0ZEE4enBPZUw5WXE2OHdhWS1acFpybVEwbUFtSWZrbERfeUZ4cmx6YUh4SWc?oc=5",
@@ -20,6 +810,16 @@
     "kat": "Trafik/Kaza"
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVmtMMUhIUEo5TEZZWUZyLUE0a3NkU21zMmtVTVM2cTFCUG55UEktSk9CaXgtc0ZlZ2R2czJod1JBeDk5eVp4NUdxVXFaNXFUTmlIMEk5T1Fpd3ZpNzhlbkJZS3hlbFlqV2otV0lvbVplclk1RVNKTkdkZldZWldIWHdPUmh2RnlpXzZUaQ?oc=5",
+    "t": "Samsun'daki ölümlü çatışmanın görüntüleri ortaya çıktı! - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVmtMMUhIUEo5TEZZWUZyLUE0a3NkU21zMmtVTVM2cTFCUG55UEktSk9CaXgtc0ZlZ2R2czJod1JBeDk5eVp4NUdxVXFaNXFUTmlIMEk5T1Fpd3ZpNzhlbkJZS3hlbFlqV2otV0lvbVplclk1RVNKTkdkZldZWldIWHdPUmh2RnlpXzZUaQ?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T16:10:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
+  },
+  {
     "id": "https://www.hedefhalk.com/samsundaki-olumlu-silahli-catismanin-goruntuleri-cikti",
     "t": "Samsun'daki silahlı çatışma kamerada: 1 kişi ölmüştü",
     "u": "https://www.hedefhalk.com/samsundaki-olumlu-silahli-catismanin-goruntuleri-cikti",
@@ -28,6 +828,16 @@
     "desc": "Samsun'un Vezirköprü ilçesinde 1 kişinin öldüğü, 5 kişinin yaralandığı silahlı çatışmanın güvenlik kamerası görüntüleri ortaya çıktı.",
     "img": "https://hedefhalkcom.teimg.com/crop/1280x720/hedefhalk-com/uploads/2027/01/samsun-silahli-catisma-kamerada.jpg",
     "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNHczSTJ1SjA2ckhoMjY4YW16b0U5MVJYbmVQS2VyenRrZkNhNDR1WVJTUS1kZFViNDFTeXlaU0FVTU9lYmFWQ2h2S3V6UVM0R1VkU0JYRlZ2VGlNb1E3RWNXZ2VtVk50S0dGbm5oX0pzeFpKVnBXZ1lDaTFyM1VqY1RUZE01R215WWNpUEdCYnlQQQ?oc=5",
+    "t": "Trabzon plakalı otomobil kontrolden çıktı! 1 yaralı - Haber61",
+    "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNHczSTJ1SjA2ckhoMjY4YW16b0U5MVJYbmVQS2VyenRrZkNhNDR1WVJTUS1kZFViNDFTeXlaU0FVTU9lYmFWQ2h2S3V6UVM0R1VkU0JYRlZ2VGlNb1E3RWNXZ2VtVk50S0dGbm5oX0pzeFpKVnBXZ1lDaTFyM1VqY1RUZE01R215WWNpUEdCYnlQQQ?oc=5",
+    "src": "Haber61",
+    "d": "2027-01-01T16:05:22+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdVFua1pUN3hxU1hBLUE5OHdOaXdRTlE2YVNTT1NwODVuRmVGMGg2MU5ucWh6WmtGVDBJY3hiSUhhN1E3azkzUzFROXVIbWh0Tm5HS0pKYzVTWExOVk1Ib2Q1bnBFY2RzYTNnN3BabDZQUVNub1JucDJITkV0dURIRmF2VFU0cWxtaXhvUVpMRDBDS0N2R09KU2Q5Q2RkWm45TmJNZ0NvV1pqQQ?oc=5",
@@ -48,6 +858,16 @@
     "desc": "SAMSUN HABER... Samsun'da arsa satın almak isteyenlerin tapu kaydı, imar durumu, ulaşım, altyapı ve doğal afet risklerini satış öncesinde araştırması gerekiyor.",
     "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2027/01/samsunda-arsa-alirken-dikkat-edilmesi-gerekenler-1280x720.jpg",
     "kat": "Sağlık"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGlyd0MxdDBHcHJyLTNBVmZua01USDFTS1hvblBxa2hfbVFBOG5WcVpodXZESFVPMjRyN2l0MEItM29jRURtX05Vb2Yta2lmMWZHaVRZSlkwSVI4RjdkQmdvOWlPdTdsaTZMUkZRdkVDdTczT2ttd2VzNm9tcHpyb3o4MlVCdw?oc=5",
+    "t": "Samsun'da arsa alırken nelere dikkat edilmeli? - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMGlyd0MxdDBHcHJyLTNBVmZua01USDFTS1hvblBxa2hfbVFBOG5WcVpodXZESFVPMjRyN2l0MEItM29jRURtX05Vb2Yta2lmMWZHaVRZSlkwSVI4RjdkQmdvOWlPdTdsaTZMUkZRdkVDdTczT2ttd2VzNm9tcHpyb3o4MlVCdw?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T16:02:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
   },
   {
     "id": "https://www.hedefhalk.com/samsunda-kontrolden-cikan-otomobil-refuje-cikti-1-yarali-1",
@@ -148,6 +968,26 @@
     "desc": "Samsun'un İlkadım ilçesinde kontrolden çıkarak refüje çıkan otomobilin sürücüsü yaralandı.",
     "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2027/01/agency/iha/samsunda-otomobil-refuje-cikti-surucu-yaralandi.jpg",
     "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2ZmWWhGRTV3MU80NkJQLXhCa3RvUkN3d202dERRZWYyZHd1ZWVUY2k0VkNaeDVaSGNhZHJrSFJhM0hsWDFtOXFqOXNVMURZenAzYjV4eHU3Q1pDQmwtYXNuMDl2d3dKX2s5SVdWZEhKeHdCcDhqSTVQYXVxanR5YW5JLVc1RjhQZUdRTjRwMnlfNHlaT2NXcUZmQ0dmXzQ?oc=5",
+    "t": "Samsun’da otomobil refüje çıktı, sürücü yaralandı - İhlas Haber Ajansı",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV2ZmWWhGRTV3MU80NkJQLXhCa3RvUkN3d202dERRZWYyZHd1ZWVUY2k0VkNaeDVaSGNhZHJrSFJhM0hsWDFtOXFqOXNVMURZenAzYjV4eHU3Q1pDQmwtYXNuMDl2d3dKX2s5SVdWZEhKeHdCcDhqSTVQYXVxanR5YW5JLVc1RjhQZUdRTjRwMnlfNHlaT2NXcUZmQ0dmXzQ?oc=5",
+    "src": "İhlas Haber Ajansı",
+    "d": "2027-01-01T15:34:50+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNm1mZ0FfS28zWW9VZ0o2VF9hZHlSSVpLVEdJdXZtSElsaFpPcVhmZ3V0S0V4X2p4OHVqZXFiN3pWc2ZGbWd3Rmc3NXUtS0JFd0VzNDhvbGVLeHJkc1g0M01uQmx4STRLTkRHNnR2c2ZZNldfSHBaOE9qcmNQZzA2dE82ai1pdkUtZ1hxRmpQUWl4VGd6ZE1vMjlIT3VBQnhPQVHSAZwBQVVfeXFMUEVwcWRrZUhMa29qWGgzMERNOXBQcTNmMUoyZVFrOG16SF9JV25ZQ1Z1UW5yNGF5dGotTkFMajBlQW16V1preHJBM1B1anFubllXYWxBRWJ1eC1QVnQwMFV6dzhrRFV1SW5HZ1hxeFotdlVISmRSR2h4U3ozUzc5NENWQzJHU3VnbE1ocFdycEpmZmtaeTZVRGlRWkVI?oc=5",
+    "t": "Samsun İlkadım'da refüje çıkan otomobilin sürücüsü yaralanıp hastaneye kaldırıldı - Son Dakika",
+    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNm1mZ0FfS28zWW9VZ0o2VF9hZHlSSVpLVEdJdXZtSElsaFpPcVhmZ3V0S0V4X2p4OHVqZXFiN3pWc2ZGbWd3Rmc3NXUtS0JFd0VzNDhvbGVLeHJkc1g0M01uQmx4STRLTkRHNnR2c2ZZNldfSHBaOE9qcmNQZzA2dE82ai1pdkUtZ1hxRmpQUWl4VGd6ZE1vMjlIT3VBQnhPQVHSAZwBQVVfeXFMUEVwcWRrZUhMa29qWGgzMERNOXBQcTNmMUoyZVFrOG16SF9JV25ZQ1Z1UW5yNGF5dGotTkFMajBlQW16V1preHJBM1B1anFubllXYWxBRWJ1eC1QVnQwMFV6dzhrRFV1SW5HZ1hxeFotdlVISmRSR2h4U3ozUzc5NENWQzJHU3VnbE1ocFdycEpmZmtaeTZVRGlRWkVI?oc=5",
+    "src": "Son Dakika",
+    "d": "2027-01-01T15:34:50+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Sağlık"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUkZnZGdQODFLNGVLencyTVBfUFIzeUpTREhaQ25tWHVWLWpWeVRYX01HWUVmRll6QWpNYXZXb09reXV2UHhXSk5LbnlmUWlObk9VdlQzOGtldFg4M2MyeUdPa2k0ODBzZjg2SGZHMjVfRnlzN0pNUk8ybzUzcm82VXFRRUN5TUppLXgxQ0FTS2xleEhPRWlJaEZ5SmxLUzhmSmRnQmgzUdIBV0FVX3lxTE9VVXpfY3ZHcEh1R29wT1Q0VS1VeXo1VnBjRm5nbnFxWGUyZWtLNXA4ZG13SnM2bHNhMXByZnQ5Z0xKQnNneWU4R0pmajZaX29vRlo3eDA5SQ?oc=5",
@@ -550,12 +1390,32 @@
     "kat": "Gündem"
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkgxTXVFTndUbU9vTjktZ0Zyd2ZRNUpXbDBWMXg4N1c3RjRyS1BUbkxuX2p4VkxrRGlQLS1hNm41WU1heHBKOTRRQ3VJWmpUY01lOTVVUmJYYmV1WTZRdFJqYl9PX2lfTzAya2xCdlJvbDhwVUJhNVBoc09ZbWZMckpVTjZ6NnR3WEV1aTFDYmoxR09ETU52UWh1ZjVpbUp4cW9TM2FndHJuUHpBb1VraVBwMG82eFU?oc=5",
+    "t": "Samsun Atakum'da 15 yaşındaki çocuk iki genci bıçakla yaraladı - Yeni Ankara",
+    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdkgxTXVFTndUbU9vTjktZ0Zyd2ZRNUpXbDBWMXg4N1c3RjRyS1BUbkxuX2p4VkxrRGlQLS1hNm41WU1heHBKOTRRQ3VJWmpUY01lOTVVUmJYYmV1WTZRdFJqYl9PX2lfTzAya2xCdlJvbDhwVUJhNVBoc09ZbWZMckpVTjZ6NnR3WEV1aTFDYmoxR09ETU52UWh1ZjVpbUp4cW9TM2FndHJuUHpBb1VraVBwMG82eFU?oc=5",
+    "src": "Yeni Ankara",
+    "d": "2027-01-01T13:54:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Sağlık"
+  },
+  {
     "id": "https://www.gazetegercek.com.tr/samsunda-15-yasindaki-cocuk-dehset-sacti/248884",
     "t": "Samsun'da 15 yaşındaki çocuk dehşet saçtı",
     "u": "https://www.gazetegercek.com.tr/samsunda-15-yasindaki-cocuk-dehset-sacti/248884",
     "src": "Gazete Gerçek",
     "d": "2027-01-01T16:53:31+03:00",
     "desc": "Samsun'un Atakum ilçesinde 15 yaşındaki çocuk, kavga esnasında 19 yaşındaki iki genci bıçakla yaraladı.",
+    "img": "",
+    "kat": "Sağlık"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYTJuZlVZNUVITGhNUVBQQ1dwTHdqbmoxQUYtRVVzQ0JIbVl3QzJfTnBkMkFTajREWU9YNnRRQnhGYXl5Mmk4ZjR6aFVnNkFBYTRFVG12MGRpRUtWMjZZWEVzTW1ERk5WcGdYQmVWM0JWTm83c21Td05IZl8xNDltMGIzZm45QQ?oc=5",
+    "t": "Samsun'da 15 yaşındaki çocuk dehşet saçtı - Gazete Gerçek",
+    "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYTJuZlVZNUVITGhNUVBQQ1dwTHdqbmoxQUYtRVVzQ0JIbVl3QzJfTnBkMkFTajREWU9YNnRRQnhGYXl5Mmk4ZjR6aFVnNkFBYTRFVG12MGRpRUtWMjZZWEVzTW1ERk5WcGdYQmVWM0JWTm83c21Td05IZl8xNDltMGIzZm45QQ?oc=5",
+    "src": "Gazete Gerçek",
+    "d": "2027-01-01T13:53:31+00:00",
+    "desc": "",
     "img": "",
     "kat": "Sağlık"
   },
@@ -867,6 +1727,16 @@
     "d": "2027-01-01T15:51:00+03:00",
     "desc": "Samsun'un Atakum ilçesinde 3 arkadaş, 2027'nin ilk sabahında Kurupelit Yat Limanı'nda Karadeniz'in soğuk sularına girerek yeni yılı karşıladı.",
     "img": "https://hedefhalkcom.teimg.com/crop/1280x720/hedefhalk-com/uploads/2027/01/samsun-1-ocak-denize-girdiler.jpg",
+    "kat": "Gündem"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGpic2xnLW9GSW9xMno0SkFjLVZTbl9IVzlCeWU0bWNsQUNneHBsTEV3bUJHeEVxVmJhbm5ZWDhMdWlWUmRSWGZXbUJaZGtkcy13TU5sSm9GUmRYaHZEdzFPakthSzR0LW9lRjJJczRhU0dOSG9na2Z0SGxNZXVMcTJPTHJMWjR0ZWxwd2dWSWVxSFpBbFREd2tfR1p1MUdaX05jcnJB?oc=5",
+    "t": "Yeni yılın ilk sabahı, Karadeniz'in soğuk sularına girdiler - Milliyet",
+    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObGpic2xnLW9GSW9xMno0SkFjLVZTbl9IVzlCeWU0bWNsQUNneHBsTEV3bUJHeEVxVmJhbm5ZWDhMdWlWUmRSWGZXbUJaZGtkcy13TU5sSm9GUmRYaHZEdzFPakthSzR0LW9lRjJJczRhU0dOSG9na2Z0SGxNZXVMcTJPTHJMWjR0ZWxwd2dWSWVxSFpBbFREd2tfR1p1MUdaX05jcnJB?oc=5",
+    "src": "Milliyet",
+    "d": "2027-01-01T12:50:37+00:00",
+    "desc": "",
+    "img": "",
     "kat": "Gündem"
   },
   {
@@ -1310,6 +2180,16 @@
     "kat": "Gündem"
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZEZJM3VhMlc0aUJ1WlYyQ2c2UnFPenRrSnUzUzc2Rk1UUFM0dFN1MFBaMVIwZHl6aDEzOHFIZUVzSTBvbG0xTlNNWmZOb21ocS04R1VzTXYyZ1ZQQWUyY0VBZ1lJVE5ONGpaOWlOVnE5a014ak5RN0tZT1l5ZS1XZg?oc=5",
+    "t": "Mall of Samsun projesine ilk yapı ruhsatı verildi - Samsun Gazetesi",
+    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZEZJM3VhMlc0aUJ1WlYyQ2c2UnFPenRrSnUzUzc2Rk1UUFM0dFN1MFBaMVIwZHl6aDEzOHFIZUVzSTBvbG0xTlNNWmZOb21ocS04R1VzTXYyZ1ZQQWUyY0VBZ1lJVE5ONGpaOWlOVnE5a014ak5RN0tZT1l5ZS1XZg?oc=5",
+    "src": "Samsun Gazetesi",
+    "d": "2027-01-01T11:19:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
+  },
+  {
     "id": "https://www.samsuncanlihaber.com/carsambada-bin-kisi-sorgulandi-uyusturucu-madde-ve-ruhsatsiz-silahlar-ele-gecirildi",
     "t": "Samsun'da yılbaşı gecesi jandarma sahadaydı",
     "u": "https://www.samsuncanlihaber.com/carsambada-bin-kisi-sorgulandi-uyusturucu-madde-ve-ruhsatsiz-silahlar-ele-gecirildi",
@@ -1550,6 +2430,16 @@
     "kat": "Ekonomi"
   },
   {
+    "id": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbms2TWp5TlZ1a0FpV05TT3JSMmFoSHZEX1V2bmZRamtqT01XZEhtOG1ZYmRyTUtlNXpBTHJ6QnN3S3JtTXVHLTFaNnBqaW50bTVCQzJBUFBqYXBWRTBxLTVFZTkyeHdhUXpUVUZjTEluYzJHRkNmXzdYdmN2OFlYeTM2QVlTTTZQdFJyblZnUERqVVRDWjhGbnFLc1FpczJvbFRDNQ?oc=5",
+    "t": "Samsun'da yeni yılın ilk sabahı Karadeniz'in soğuk sularına girdiler - Ensonhaber",
+    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbms2TWp5TlZ1a0FpV05TT3JSMmFoSHZEX1V2bmZRamtqT01XZEhtOG1ZYmRyTUtlNXpBTHJ6QnN3S3JtTXVHLTFaNnBqaW50bTVCQzJBUFBqYXBWRTBxLTVFZTkyeHdhUXpUVUZjTEluYzJHRkNmXzdYdmN2OFlYeTM2QVlTTTZQdFJyblZnUERqVVRDWjhGbnFLc1FpczJvbFRDNQ?oc=5",
+    "src": "Ensonhaber",
+    "d": "2027-01-01T10:03:34+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
+  },
+  {
     "id": "https://www.dengegazetesi.com.tr/delegeler-ve-muhtarlar-yemekte-bulustu-231674h.htm",
     "t": "Delegeler ve muhtarlar yemekte buluştu",
     "u": "https://www.dengegazetesi.com.tr/delegeler-ve-muhtarlar-yemekte-bulustu-231674h.htm",
@@ -1568,6 +2458,16 @@
     "desc": "Samsunspor, ara transfer döneminde savunma hattını güçlendirmek için Gaziantep FK forması giyen Arda Kızıldağ ile yürüttüğü görüşmelerde önemli aşama kaydetti.",
     "img": "https://d.dengegazetesi.com.tr/news/257270.jpg",
     "kat": "Spor"
+  },
+  {
+    "id": "https://acikgazete.com/kose-yazilari/yusuf-yavuz/kendi-kiracisinin-insa-ettigi-duvarlarin-ardinda-yatan-baskan/",
+    "t": "Kendi kiracısının inşa ettiği duvarların ardında yatan başkan!",
+    "u": "https://acikgazete.com/kose-yazilari/yusuf-yavuz/kendi-kiracisinin-insa-ettigi-duvarlarin-ardinda-yatan-baskan/",
+    "src": "Açık Gazete",
+    "d": "2027-01-01T09:59:04+00:00",
+    "desc": "YUSUF YAVUZ / AÇIK GAZETE &#8211; Antalya’da Muhittin Böcek iddianamesinde yer alan çarpıcı bir detay, yerel siyasetin ve kurulan güç oyununun nasıl bir trajediye dönüşebileceğini de gözler önüne seriyor: Muhittin Böcek, 1,5 yıldır kendi kiracısının inşa ettiği cezaevinde tutuklu bulunuyor… Antalya siyasetinin son 20 yılında öne çıkan figürlerden biri olan Büyükşehir Belediye Başkanı Muhittin Böce",
+    "img": "",
+    "kat": "Siyaset"
   },
   {
     "id": "https://www.samsunhaber.com/daglarin-arasinda-sakli-cennet-ayvacik-yesili-ve-mavisiyle-mest-ediyor",
@@ -1660,6 +2560,16 @@
     "kat": "Spor"
   },
   {
+    "id": "https://acikgazete.com/sizden/kuba-devrimi-68-yasinda/",
+    "t": "Küba Devrimi 68 yaşında",
+    "u": "https://acikgazete.com/sizden/kuba-devrimi-68-yasinda/",
+    "src": "Açık Gazete",
+    "d": "2027-01-01T09:19:59+00:00",
+    "desc": "Aydın Çubukçu / EVRENSEL Nâzım Hikmet’in Havana Röportajı adlı uzun ve harika şiiri, Küba Devrimi’ni başlangıcından zaferine kadar hiçbir tarih kitabının, politik konuşmanın, propaganda bildirilerinin anlatamayacağı kadar renkli, heyecanlı ve derin bir sevgiyle anlatır. Devrimden yaklaşık üç yıl sonra Prag’dan havalanan bir uçakla okyanusu aşar ve henüz ayakları üzerinde dikilmeye çalışan çocuk de",
+    "img": "",
+    "kat": "Sağlık"
+  },
+  {
     "id": "https://www.samsuncanlihaber.com/samsunda-bugun-nereler-acik-nereler-kapali",
     "t": "Samsun'da bugün nereler açık, nereler kapalı?",
     "u": "https://www.samsuncanlihaber.com/samsunda-bugun-nereler-acik-nereler-kapali",
@@ -1710,6 +2620,16 @@
     "kat": "Gündem"
   },
   {
+    "id": "https://acikgazete.com/turkiye/memur-ve-emeklinin-gozu-4-ocakta-enflasyon-farki-kesinlesiyor/",
+    "t": "Memur ve emeklinin gözü 4 Ocak’ta: Enflasyon farkı kesinleşiyor",
+    "u": "https://acikgazete.com/turkiye/memur-ve-emeklinin-gozu-4-ocakta-enflasyon-farki-kesinlesiyor/",
+    "src": "Açık Gazete",
+    "d": "2027-01-01T09:10:19+00:00",
+    "desc": "Asgari ücretin ardından gözler memur ve emekli aylıklarına yapılacak zamma çevrildi. TÜİK&#8217;in aralık ayı enflasyon verilerini açıklamasıyla ocak ayında uygulanacak zam oranı belli olacak. Asgari ücretin açıklanmasının ardından devlet memurları, sözleşmeliler ve emekliler, maaş artışına odaklandı. Türkiye İstatistik Kurumu (TÜİK), aralık ayı enflasyon verilerini 4 Ocak Pazartesi günü saat 10.0",
+    "img": "",
+    "kat": "Ekonomi"
+  },
+  {
     "id": "https://www.gazetegercek.com.tr/samsunda-daglardaki-sakli-cennet/248861",
     "t": "Samsun’da dağlardaki saklı cennet",
     "u": "https://www.gazetegercek.com.tr/samsunda-daglardaki-sakli-cennet/248861",
@@ -1730,6 +2650,16 @@
     "kat": "Trafik/Kaza"
   },
   {
+    "id": "https://acikgazete.com/featured/abdde-siber-saldiri-alarmi-virginiada-ohal/",
+    "t": "ABD’de siber saldırı alarmı! Virginia’da OHAL",
+    "u": "https://acikgazete.com/featured/abdde-siber-saldiri-alarmi-virginiada-ohal/",
+    "src": "Açık Gazete",
+    "d": "2027-01-01T09:04:12+00:00",
+    "desc": "ABD&#8217;nin Virginia eyaletinde, artan siber tehditler ve kamu kurumlarını hedef alan siber saldırılar nedeniyle olağanüstü hal ilan edildi. Virginia Valiliğinden yapılan yazılı açıklamada, Vali Abigail Spanberger&#8217;in artan siber tehditler ve eyalet genelindeki kamu kurumlarını etkileyen siber saldırılar nedeniyle olağanüstü hal ilan edilmesini öngören kararnameyi imzaladığı bildirildi. SİB",
+    "img": "",
+    "kat": "Asayiş"
+  },
+  {
     "id": "https://www.samsuncanlihaber.com/73-yasinda-okuma-yazma-kursuna-giden-emine-teyze-ogrenme-azmiyle-ornek-oluyor",
     "t": "Samsun'da 73 yaşındaki Emine teyzenin örnek azmi",
     "u": "https://www.samsuncanlihaber.com/73-yasinda-okuma-yazma-kursuna-giden-emine-teyze-ogrenme-azmiyle-ornek-oluyor",
@@ -1738,6 +2668,16 @@
     "desc": "Samsun'da Kur'an-ı Kerim'i daha iyi okuyup anlayabilmek için iki yıldır okuma yazma kursuna devam eden 73 yaşındaki Emine Yalçın, öğrenme azmi ve kararlılığıyla çevresine örnek oluyor.",
     "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2027/01/samsunda-73-yasindaki-emine-teyzenin-ornek-azmi.png",
     "kat": "Sağlık"
+  },
+  {
+    "id": "https://acikgazete.com/turkiye/elektrige-gizli-zam-ayni-tuketim-daha-yuksek-fatura/",
+    "t": "Elektriğe “gizli” zam: Aynı tüketim, daha yüksek fatura",
+    "u": "https://acikgazete.com/turkiye/elektrige-gizli-zam-ayni-tuketim-daha-yuksek-fatura/",
+    "src": "Açık Gazete",
+    "d": "2027-01-01T09:01:05+00:00",
+    "desc": "Pelin Ünker / DW &#8211; Elektrikte destekli tarifeden yararlanma sınırı 2027&#8217;de yıllık 3000 kWh&#8217;ye düşecek. EMO&#8217;nun &#8220;örtülü zam&#8221; dediği düzenleme kimleri etkileyecek, faturalar nasıl hesaplanacak? Aynı buzdolabı, aynı çamaşır makinesi, aynı aydınlatma. Elektrik kullanımınız değişmese de gelecek yıl faturanız daha yüksek gelebilir. Çünkü elektrik fiyatı kadar hangi ta",
+    "img": "",
+    "kat": "Ekonomi"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaU9ETGhqZjc0bUlzamp1TWRqZS10RUJaSHRkZ3ZhZzVhMnRPSTNrSlRCN0NLWGpndzVfMnotbXZGZDR1a3NIMGF5TXN1cC1qUmx3SVF4WmhGRDZDZkdWdm5aeHp6aFdsWVl1c1JEaVI1NFFsdUFXd3RYNEdJbjdRVmloeUIxVC1lb2p3d2tJSVdneDVNSER0QkJRMVZDa1pnREJMVkN1dElfLTZl?oc=5",
@@ -2568,6 +3508,16 @@
     "desc": "",
     "img": "",
     "kat": "Eğitim"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVHF1NzdTemJjeTUycGprQWRCOEh6WGxCWlRxejhzX3BjcldKdnJnazQzcmwtRzhjbjkxV3JSZHp6TWpSRllPS2doZGt2QzJVdVVxWWROaUlaRmQwb2ttZ1hZeHpOVldzWXQ4dm1WS21rRGY1YTRvNmhmaThrdEd6bkEwUDB3ajlVaVV3SVZQcXRPUzdsWk9OdzlHMNIBqwFBVV95cUxNSmFhcWM4YWNoZFJ2T09hVHkxa0ZIMDVUOG5fdWluMVNLNi1ab3ktakNLWlJmRTVoOFVfbFpXbzZuSlpIdHIzc29QXzgzYkpkaGR0UjJoNEptd3Z3Wk9KcDF2NjVRSC1hZWpya2l5MjdpTHFlSUtqVUg5eTF4S0FubnNFUDk1ZkxLLUUwcmpqYkpPSHBELXRDaVROM2hXT1ZRR29zaFNjeUI4aXc?oc=5",
+    "t": "Samsun’da 2027 Coşkusu! Atakum’da Yüzlerce Kişi Bir Araya Geldi - Bafra55.net",
+    "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNVHF1NzdTemJjeTUycGprQWRCOEh6WGxCWlRxejhzX3BjcldKdnJnazQzcmwtRzhjbjkxV3JSZHp6TWpSRllPS2doZGt2QzJVdVVxWWROaUlaRmQwb2ttZ1hZeHpOVldzWXQ4dm1WS21rRGY1YTRvNmhmaThrdEd6bkEwUDB3ajlVaVV3SVZQcXRPUzdsWk9OdzlHMNIBqwFBVV95cUxNSmFhcWM4YWNoZFJ2T09hVHkxa0ZIMDVUOG5fdWluMVNLNi1ab3ktakNLWlJmRTVoOFVfbFpXbzZuSlpIdHIzc29QXzgzYkpkaGR0UjJoNEptd3Z3Wk9KcDF2NjVRSC1hZWpya2l5MjdpTHFlSUtqVUg5eTF4S0FubnNFUDk1ZkxLLUUwcmpqYkpPSHBELXRDaVROM2hXT1ZRR29zaFNjeUI4aXc?oc=5",
+    "src": "Bafra55.net",
+    "d": "2026-12-31T22:15:00+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Gündem"
   },
   {
     "id": "https://www.hedefhalk.com/samsunda-yuzlerce-kisi-2027yi-coskuyla-karsiladi",
@@ -4098,6 +5048,16 @@
     "desc": "Ondokuz Mayıs Üniversitesi (OMÜ) Millî Teknoloji Atölyesi koordinasyonunda düzenlenen AR-GE Kampı'nda öğrenciler, araştırma, tasarım ve üretim süreçlerini uygulamalı olarak deneyimleyerek yenilikçi projeler geliştirdi.",
     "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2026/12/agency/iha/omude-ogrenciler-ar-ge-kampinda-projelerini-gelistirdi.jpg",
     "kat": "Eğitim"
+  },
+  {
+    "id": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDBRakhqbmJySXJac2xHTWl1SU5YeHIyN3Z3MExCclpSNllYUUlVTDA1OFJ2bUhJbGI2am93aEwwelV0Q2tULXRRSXVBQTBGR2dZNEprOUlJMEZQU1pSY2xvRjRubmFlS3FVZTVuRUxVOW8xZzZQcU1Na3BWUHh0cFpqcXVDY2tFTkhXVkUxOG5rb0hwQ1ZNaWFzSkFJc3c?oc=5",
+    "t": "Samsun Çarşamba’da Ambulans ile Öğrenci Servisi Çarpıştı: 2 Yaralı - Samsun İlk Haber",
+    "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTDBRakhqbmJySXJac2xHTWl1SU5YeHIyN3Z3MExCclpSNllYUUlVTDA1OFJ2bUhJbGI2am93aEwwelV0Q2tULXRRSXVBQTBGR2dZNEprOUlJMEZQU1pSY2xvRjRubmFlS3FVZTVuRUxVOW8xZzZQcU1Na3BWUHh0cFpqcXVDY2tFTkhXVkUxOG5rb0hwQ1ZNaWFzSkFJc3c?oc=5",
+    "src": "Samsun İlk Haber",
+    "d": "2026-12-31T13:39:59+00:00",
+    "desc": "",
+    "img": "",
+    "kat": "Trafik/Kaza"
   },
   {
     "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdWt5S09jX3J5LVZUWVRWVnBhOV9WVmM1ZkxIY0x3aW8wWXJteDVZd2ZIOWVWakdaWUtKZTR6ck1HY3lESXBod2pRdUYyQTdmanVJMjFCNWFuZ0o4V0czd043SW9RVGdMT3NCdWs2aUd0aFQ4WV9IWnNyelN2MDA1dGstUHJrak9tM3FRQnZqY1NSU1g5alpyTWtJSlVuTE0tZ2Fxb0NwYw?oc=5",
@@ -14036,966 +14996,6 @@
     "src": "Gazete Gerçek",
     "d": "2026-12-29T16:13:57+03:00",
     "desc": "Samsun’un 19 Mayıs ilçesinde yasa dışı midye avcılığına yönelik denetimde, bir tekne ve tır içerisinde 10 ton kara kıllı midye ele geçirildi. Denize bırakılan midyelerle ilgili 2 kişiye toplam 94 bin 794 TL para cezası uygulandı.",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzhGRHo1SVl3aW1ZdEJPX3FMWlUwbWpNMF8wbnZVOW1zTFFUdXVITS04Mk9ZQk8wN0w5YmQ1ZlgyRkNFTmpxcm5HMGxtU3ZyUjRxRmNyZjAyUjF0LXR4Zy1VV1hPTXMwRDBqT0hBTmJnUnFoSERCWnc3cXhqS3lUYTNuSdIBhgFBVV95cUxPMmNpYUpYQzdkVzJfVmRpLUxqYi1xVTg3bUdGZnM5RG1YQzI0cnFYSk1PYVdvWmhpY00tai1JYXhhUmRuSVNfRHh3eG5GdVp0MXlTZnhaYXJTdEpHWWU1NlZaT1c3WVVmbUVBNU45N0pSNnlESTZLNU05V01vT2V1Ql9VNmZEZw?oc=5",
-    "t": "SON DAKİKA | Samsun'da gemi karaya oturdu! - Sabah",
-    "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdzhGRHo1SVl3aW1ZdEJPX3FMWlUwbWpNMF8wbnZVOW1zTFFUdXVITS04Mk9ZQk8wN0w5YmQ1ZlgyRkNFTmpxcm5HMGxtU3ZyUjRxRmNyZjAyUjF0LXR4Zy1VV1hPTXMwRDBqT0hBTmJnUnFoSERCWnc3cXhqS3lUYTNuSdIBhgFBVV95cUxPMmNpYUpYQzdkVzJfVmRpLUxqYi1xVTg3bUdGZnM5RG1YQzI0cnFYSk1PYVdvWmhpY00tai1JYXhhUmRuSVNfRHh3eG5GdVp0MXlTZnhaYXJTdEpHWWU1NlZaT1c3WVVmbUVBNU45N0pSNnlESTZLNU05V01vT2V1Ql9VNmZEZw?oc=5",
-    "src": "Sabah",
-    "d": "2026-12-29T13:06:47+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3JPSkRvVk5hSVkxemJIV3h2YUw0S2lkUmREQzlTOEJlbkJLbjUtbkprRG9wVW1mV2VVTzlXTHJWczNFcU9nNXo5c2hzS0lyR3Y4eTRvR2IyMHhTS2dNLVZHdDRPeXUzS2UxdHpEbzRQc3VoT25KNVVJSmxvZ0RwaNIBhgFBVV95cUxPMmNpYUpYQzdkVzJfVmRpLUxqYi1xVTg3bUdGZnM5RG1YQzI0cnFYSk1PYVdvWmhpY00tai1JYXhhUmRuSVNfRHh3eG5GdVp0MXlTZnhaYXJTdEpHWWU1NlZaT1c3WVVmbUVBNU45N0pSNnlESTZLNU05V01vT2V1Ql9VNmZEZw?oc=5",
-    "t": "SON DAKİKA | Samsun'da gemi karaya oturdu! - Sabah",
-    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOV3JPSkRvVk5hSVkxemJIV3h2YUw0S2lkUmREQzlTOEJlbkJLbjUtbkprRG9wVW1mV2VVTzlXTHJWczNFcU9nNXo5c2hzS0lyR3Y4eTRvR2IyMHhTS2dNLVZHdDRPeXUzS2UxdHpEbzRQc3VoT25KNVVJSmxvZ0RwaNIBhgFBVV95cUxPMmNpYUpYQzdkVzJfVmRpLUxqYi1xVTg3bUdGZnM5RG1YQzI0cnFYSk1PYVdvWmhpY00tai1JYXhhUmRuSVNfRHh3eG5GdVp0MXlTZnhaYXJTdEpHWWU1NlZaT1c3WVVmbUVBNU45N0pSNnlESTZLNU05V01vT2V1Ql9VNmZEZw?oc=5",
-    "src": "Sabah",
-    "d": "2026-12-29T13:06:47+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTFFNMEtFbHdQNDYwVHRnUy1KSlpEZTk5elhZdzBwRWhzZi05c1c2Zmh2ZGMxbm1ZSE9waFpKY1Z6SW9OeGQ1Zkw3eHZDVXBIRTNLUW9ya3BCYmhRcXc0bEdTM2czVmp0WF8tZU9sXzRsS3pEckM2b2xXM2ROYmVHaVRxTlkxcTEyVEJfVjd1bUNtQTRaOGlCQlY2R1FpUUZUN05LSTFaaUN3V2lqeEZSUmpIcDRnTzJQbnc?oc=5",
-    "t": "Atakum Belediyesi'nde işten çıkarılan işçilerden Yeni Parti İl Başkanı Mehmet Özdağ'a tepki! - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTFFNMEtFbHdQNDYwVHRnUy1KSlpEZTk5elhZdzBwRWhzZi05c1c2Zmh2ZGMxbm1ZSE9waFpKY1Z6SW9OeGQ1Zkw3eHZDVXBIRTNLUW9ya3BCYmhRcXc0bEdTM2czVmp0WF8tZU9sXzRsS3pEckM2b2xXM2ROYmVHaVRxTlkxcTEyVEJfVjd1bUNtQTRaOGlCQlY2R1FpUUZUN05LSTFaaUN3V2lqeEZSUmpIcDRnTzJQbnc?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T13:06:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://www.samsuncanlihaber.com/samsunun-en-fazla-buyukbas-hayvan-yetistirilen-ilcesi-hangisi",
-    "t": "Samsun'un en fazla büyükbaş hayvan yetiştirilen ilçesi hangisi?",
-    "u": "https://www.samsuncanlihaber.com/samsunun-en-fazla-buyukbas-hayvan-yetistirilen-ilcesi-hangisi",
-    "src": "Samsun Canlı Haber",
-    "d": "2026-12-29T16:01:00+03:00",
-    "desc": "Samsun'un 2024 yılı sonu hayvan kayıtlarına göre büyükbaş hayvan varlığının en fazla olduğu ilçe, 70 bin 433 hayvanla Bafra oldu.",
-    "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2026/12/078c4f48-956d-4732-8ee2-02a5bfdedb89.webp",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwWWZha3hmUmQ3TDR4Z28tdi0zNHFaaVVESkQtYTd2SjE1bENWMFJITWxIRnJ6Q2Q3M0pRMEJsMDJhNEQ0X2ExdW1XV0pHZ09PUmNSWlNUeGtiZWg0cnRPNU5sVHJGNnNWdU9pZlhXOENOTjVxVTlQTg?oc=5",
-    "t": "Samsunspor'un bir sonraki maçı ne zaman? - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBwWWZha3hmUmQ3TDR4Z28tdi0zNHFaaVVESkQtYTd2SjE1bENWMFJITWxIRnJ6Q2Q3M0pRMEJsMDJhNEQ0X2ExdW1XV0pHZ09PUmNSWlNUeGtiZWg0cnRPNU5sVHJGNnNWdU9pZlhXOENOTjVxVTlQTg?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T12:59:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://www.samsuncanlihaber.com/samsunun-hangi-ilcesinde-su-daha-kirecli",
-    "t": "Samsun'un hangi ilçesinde su daha kireçli?",
-    "u": "https://www.samsuncanlihaber.com/samsunun-hangi-ilcesinde-su-daha-kirecli",
-    "src": "Samsun Canlı Haber",
-    "d": "2026-12-29T15:57:00+03:00",
-    "desc": "SASKİ'nin Kasım 2026 su analiz sonuçlarında Çarşamba Sefalı İçme Suyu Arıtma Tesisi, incelenen yedi nokta arasında en yüksek magnezyum değerine sahip oldu.",
-    "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2026/12/99e853ae-7ee0-4c42-ac71-33ea0aea3ccc.webp",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsunhaber.com/baskan-dogan-samsunumuzun-gelecegini-saglam-altyapi-uzerine-insa-ediyoruz",
-    "t": "Başkan Doğan: \"Samsun’umuzun geleceğini sağlam altyapı üzerine inşa ediyoruz\"",
-    "u": "https://www.samsunhaber.com/baskan-dogan-samsunumuzun-gelecegini-saglam-altyapi-uzerine-insa-ediyoruz",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T15:54:00+03:00",
-    "desc": "Samsun Büyükşehir Belediye (SBB) Başkanı Halit Doğan, şehrin geleceğini sağlam altyapı üzerine inşa ettiklerini söyledi.",
-    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2026/12/altyapi-3.jpg",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1hUekI2bkhaZXphQlpWSnJHanFPZTMwd1FER0t0Mk5XS0lkWlNiOUtpWndweW1pVEhqeTNFQ0kyU3dMcjlrRjZqVW5ZUkRJTURRaEp6YXYyQzF6QVFCOUt1NWwwQWFfYm5xVlNMS05KNXYzb0oyM2JFdjgzU0g5cnBmSVlHbGo3eEx6SFg4aFhlbVhveEFjallFbVJmTTllOHdn?oc=5",
-    "t": "Başkan Doğan: \"Samsun’umuzun geleceğini sağlam altyapı üzerine inşa ediyoruz\" - Samsun Haber",
-    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQR1hUekI2bkhaZXphQlpWSnJHanFPZTMwd1FER0t0Mk5XS0lkWlNiOUtpWndweW1pVEhqeTNFQ0kyU3dMcjlrRjZqVW5ZUkRJTURRaEp6YXYyQzF6QVFCOUt1NWwwQWFfYm5xVlNMS05KNXYzb0oyM2JFdjgzU0g5cnBmSVlHbGo3eEx6SFg4aFhlbVhveEFjallFbVJmTTllOHdn?oc=5",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T12:54:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTZkFtWDYyYUZncXdWZElFQ2t2SE1VbEwzRDZTNkp5QWdvdVE4aG5XNk5QQ29fRDJGT2dwZVRTajNsbWVTVmhwcjFYQ0VHelctOHJsRXd5cDdTU0l0TTc2emRwOS1XWm5HdG9sdDFfSkdvQnU0bG5zbjAtaw?oc=5",
-    "t": "Samsun'da suyun mineral değerleri ilçe ilçe - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBTZkFtWDYyYUZncXdWZElFQ2t2SE1VbEwzRDZTNkp5QWdvdVE4aG5XNk5QQ29fRDJGT2dwZVRTajNsbWVTVmhwcjFYQ0VHelctOHJsRXd5cDdTU0l0TTc2emRwOS1XWm5HdG9sdDFfSkdvQnU0bG5zbjAtaw?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T12:50:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/samsunda-karaya-oturan-gemi-tersaneye-cekilecek-calisma-baslatildi/248619",
-    "t": "Samsun'da karaya oturan gemi tersaneye çekilecek! Çalışma başlatıldı",
-    "u": "https://www.gazetegercek.com.tr/samsunda-karaya-oturan-gemi-tersaneye-cekilecek-calisma-baslatildi/248619",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T15:48:23+03:00",
-    "desc": "Samsun'un Terme ilçesi açıklarında makine arızası nedeniyle karaya oturan Somali bandıralı geminin tersaneye çekilmesi için çalışma başlatıldı.",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.dengegazetesi.com.tr/savunmanin-temelindeki-cipler-aselsandan-210830h.htm",
-    "t": "Savunmanın temelindeki çipler ASELSAN'dan",
-    "u": "https://www.dengegazetesi.com.tr/savunmanin-temelindeki-cipler-aselsandan-210830h.htm",
-    "src": "Denge Gazetesi",
-    "d": "2026-12-29T15:47:50+03:00",
-    "desc": "ASELSAN, geliştirdiği çip tasarım ve üretim kabiliyetleriyle kritik savunma teknolojilerinde dışa bağımlılığın azaltılmasına ve Türkiye'nin yarı iletken ekosisteminin güçlenmesine katkı sağlıyor.",
-    "img": "https://d.dengegazetesi.com.tr/news/255358.jpg",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.dengegazetesi.com.tr/omude-ogrencilerden-sanatsal-uretim-210827h.htm",
-    "t": "OMÜ'de öğrencilerden sanatsal üretim",
-    "u": "https://www.dengegazetesi.com.tr/omude-ogrencilerden-sanatsal-uretim-210827h.htm",
-    "src": "Denge Gazetesi",
-    "d": "2026-12-29T15:44:35+03:00",
-    "desc": "Ondokuz Mayıs Üniversitesi (OMÜ) Eğitim Fakültesi Güzel Sanatlar Eğitimi Bölümü öğrencileri, baskı resim dersleri kapsamında yüksek baskı tekniği olan linol baskı tekniğiyle özgün eserler üretiyor.",
-    "img": "https://d.dengegazetesi.com.tr/news/255355.jpg",
-    "kat": "Eğitim"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORjZfS1BvUlZEY2xDTEY3bldDYldJWnhScWxVdTB1Y1BoZUxSQnBOQkI1ay1BWklCdHFwSXctQmtKeE8wN2twSUU1Z09mMnZDWWFLRVN0cVhKMlpPUnBxeVJGQWdyaEplZDlOY3hNMjFkZEJrellsT3ByTlY2TEh3dA?oc=5",
-    "t": "Samsun'da eski telefonu olanlar dikkat! 12 ay uyarısı - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORjZfS1BvUlZEY2xDTEY3bldDYldJWnhScWxVdTB1Y1BoZUxSQnBOQkI1ay1BWklCdHFwSXctQmtKeE8wN2twSUU1Z09mMnZDWWFLRVN0cVhKMlpPUnBxeVJGQWdyaEplZDlOY3hNMjFkZEJrellsT3ByTlY2TEh3dA?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T12:36:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsunhaber.com/samsunda-bir-yilda-9-bin-142-cenaze-hizmeti",
-    "t": "Samsun’da bir yılda 9 bin 142 cenaze hizmeti",
-    "u": "https://www.samsunhaber.com/samsunda-bir-yilda-9-bin-142-cenaze-hizmeti",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T15:32:00+03:00",
-    "desc": "Samsun Büyükşehir Belediyesi (SBB) tarafından 2026 yılında şimdiye kadar toplam 9 bin 142 cenaze hizmeti gerçekleştirdi. Bu hizmetin 5 bin 332’sini ilçeler arası cenaze nakilleri oluşturdu.",
-    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2026/12/hizmet-25.jpg",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LSnpCUllkT29WTmpkOU91Q1h6ZU5YZ0FleE9TWmNrMmxfd1FCTnBxV2JUSmNRdGRLMEw1dm9iaTg5U0dzWi03RjVkc1NwR0paUHg1SG1ucWE3SS04dERyN1dfWG9vcVROc1dEd0xDTWh6WWQ2czRzOGw5NA?oc=5",
-    "t": "Samsun’da bir yılda 9 bin 142 cenaze hizmeti - Samsun Haber",
-    "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5LSnpCUllkT29WTmpkOU91Q1h6ZU5YZ0FleE9TWmNrMmxfd1FCTnBxV2JUSmNRdGRLMEw1dm9iaTg5U0dzWi03RjVkc1NwR0paUHg1SG1ucWE3SS04dERyN1dfWG9vcVROc1dEd0xDTWh6WWQ2czRzOGw5NA?oc=5",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T12:32:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmpfSUFLaEVTdW1aUXV6OXZpd2VZMnFiNDU2VHhzajR2eXczaDJhTEZoYzJSTzNOS0FLOW5WU0NJVWZ4RWx2WTBaQk9vZFMzdm9PdUF5ZWM4Z19WYVZhRHY3dDh0TGgyd0VwZWlDUkVITXRXajc3OTJRVDRpbnFQU2d1N0ZLd1l6WWdNaDZ3?oc=5",
-    "t": "Samsun'da haksız fiyat artışına karşı denetimler sürüyor - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPbmpfSUFLaEVTdW1aUXV6OXZpd2VZMnFiNDU2VHhzajR2eXczaDJhTEZoYzJSTzNOS0FLOW5WU0NJVWZ4RWx2WTBaQk9vZFMzdm9PdUF5ZWM4Z19WYVZhRHY3dDh0TGgyd0VwZWlDUkVITXRXajc3OTJRVDRpbnFQU2d1N0ZLd1l6WWdNaDZ3?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T12:25:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Ekonomi"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnJtOVdTaUdLcUo0c3NoVVNEMmZvbzB6czV5MEJzZnZrVlFTLWpjNXFLOWlBSS1VdG14ZWRwU0htNGF4UEc4ODFkRzdwRXVlWlhXcUVsbVNuUWl0ZkhyQXpDZ1FPWXNjcFB0Z3BORzJJajF1eks5QmNlaC1ObnhsLVFFXzBtc2wwZzcwaGdYX21RZ2ludlc0UEZZb0VHWUwybHZLYzh2OXlUa2s?oc=5",
-    "t": "Samsun'da bir yılda 9 bin 142 cenaze hizmeti - Habertürk",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTnJtOVdTaUdLcUo0c3NoVVNEMmZvbzB6czV5MEJzZnZrVlFTLWpjNXFLOWlBSS1VdG14ZWRwU0htNGF4UEc4ODFkRzdwRXVlWlhXcUVsbVNuUWl0ZkhyQXpDZ1FPWXNjcFB0Z3BORzJJajF1eks5QmNlaC1ObnhsLVFFXzBtc2wwZzcwaGdYX21RZ2ludlc0UEZZb0VHWUwybHZLYzh2OXlUa2s?oc=5",
-    "src": "Habertürk",
-    "d": "2026-12-29T12:20:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmZzVml0M3ZjSTRQMGFLSUdLa3FzZkJ1dlpieElEdDlSZDhrbU5hWk0wTWEyZjF1dG15UmhrVGVheVZJUjJyYzlza19CaUttNFJyQ25talotelhkZUxqR1VGMHJiZlpPS3oyV3FKcjJTOXZiakxWX1pfSGNHcnBRWFlDcFlkUDgwRnVxbHB0dUF3T1hnWlI0?oc=5",
-    "t": "Samsun’da 10 ton kaçak midye ele geçirildi - İhlas Haber Ajansı",
-    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVmZzVml0M3ZjSTRQMGFLSUdLa3FzZkJ1dlpieElEdDlSZDhrbU5hWk0wTWEyZjF1dG15UmhrVGVheVZJUjJyYzlza19CaUttNFJyQ25talotelhkZUxqR1VGMHJiZlpPS3oyV3FKcjJTOXZiakxWX1pfSGNHcnBRWFlDcFlkUDgwRnVxbHB0dUF3T1hnWlI0?oc=5",
-    "src": "İhlas Haber Ajansı",
-    "d": "2026-12-29T12:19:36+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2NFTktDQVpIS0dLelM5VjhuNmdGYTRWU09VTGk0N291WjhFNzJTYXpzUmkzRWs0RlJRMHlhZHNldGh6TU9Vbzh5cHpva090dU96N09pMUJYMXNXaGpFU3Rtd092REhOMUNWbUNQX0Y3WGtpQlc1T3VDdDlNbXFaay1VWVhfWDVJaEZCaHdTNEJCZ295RmI4RVJB?oc=5",
-    "t": "Samsun’da bir yılda 9 bin 142 cenaze hizmeti - İhlas Haber Ajansı",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNb2NFTktDQVpIS0dLelM5VjhuNmdGYTRWU09VTGk0N291WjhFNzJTYXpzUmkzRWs0RlJRMHlhZHNldGh6TU9Vbzh5cHpva090dU96N09pMUJYMXNXaGpFU3Rtd092REhOMUNWbUNQX0Y3WGtpQlc1T3VDdDlNbXFaay1VWVhfWDVJaEZCaHdTNEJCZ295RmI4RVJB?oc=5",
-    "src": "İhlas Haber Ajansı",
-    "d": "2026-12-29T12:19:36+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsuncanlihaber.com/samsunda-bir-yilda-9-bin-142-cenaze-hizmeti",
-    "t": "Samsun'da bir yılda 9 bin 142 cenaze hizmeti",
-    "u": "https://www.samsuncanlihaber.com/samsunda-bir-yilda-9-bin-142-cenaze-hizmeti",
-    "src": "Samsun Canlı Haber",
-    "d": "2026-12-29T15:19:36+03:00",
-    "desc": "SAMSUN (İHA) - Samsun Büyükşehir Belediyesi (SBB) tarafından 2026 yılında şimdiye kadar toplam 9 bin 142 cenaze hizmeti gerçekleştirdi. Bu hizmetin 5 bin 332'sini ilçeler arası cenaze nakilleri oluşturdu.",
-    "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2026/12/agency/iha/samsunda-bir-yilda-9-bin-142-cenaze-hizmeti.jpg",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://www.dengegazetesi.com.tr/canik-belediyesi-10-bin-ton-asfalt-serdi-210824h.htm",
-    "t": "Canik Belediyesi 10 bin ton asfalt serdi",
-    "u": "https://www.dengegazetesi.com.tr/canik-belediyesi-10-bin-ton-asfalt-serdi-210824h.htm",
-    "src": "Denge Gazetesi",
-    "d": "2026-12-29T15:13:55+03:00",
-    "desc": "Canik Belediyesi, 2026 yılında yaptığı yol çalışmalarında 10 bin 200 ton asfalt serimi gerçekleştirdi.",
-    "img": "https://d.dengegazetesi.com.tr/news/255351.jpg",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMllRUGNZaEF3WXZFNk4yVFBSTHdlbmEwbVlqRmpraTVNM2pCbmloaXRydVF5RDJ2Q2QzSnRxaTcyVmVmZG5KUktlUmxfWksxQS02MGNNSnFRU011UldQQUxqTlh1Y2NMRHp3Rl9pY0gwZjBhY3NxdFRpbVlOME9CbERzS3VfaGVQLWwxMkNDYVlEZnFqajdFamRFdWxkaTFwSUpxa3lPOVhFd3RpdkF6YmtkV2lUcVJqVHNpTlVibVJEdw?oc=5",
-    "t": "Başkan Doğan: \"Samsun’umuzun geleceğini sağlam altyapı üzerine inşa ediyoruz\" - İhlas Haber Ajansı",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMllRUGNZaEF3WXZFNk4yVFBSTHdlbmEwbVlqRmpraTVNM2pCbmloaXRydVF5RDJ2Q2QzSnRxaTcyVmVmZG5KUktlUmxfWksxQS02MGNNSnFRU011UldQQUxqTlh1Y2NMRHp3Rl9pY0gwZjBhY3NxdFRpbVlOME9CbERzS3VfaGVQLWwxMkNDYVlEZnFqajdFamRFdWxkaTFwSUpxa3lPOVhFd3RpdkF6YmtkV2lUcVJqVHNpTlVibVJEdw?oc=5",
-    "src": "İhlas Haber Ajansı",
-    "d": "2026-12-29T12:09:25+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://www.samsuncanlihaber.com/baskan-dogan-samsunumuzun-gelecegini-saglam-altyapi-uzerine-insa-ediyoruz",
-    "t": "Başkan Doğan: 'Samsun'umuzun geleceğini sağlam altyapı üzerine inşa ediyoruz'",
-    "u": "https://www.samsuncanlihaber.com/baskan-dogan-samsunumuzun-gelecegini-saglam-altyapi-uzerine-insa-ediyoruz",
-    "src": "Samsun Canlı Haber",
-    "d": "2026-12-29T15:09:25+03:00",
-    "desc": "Samsun Büyükşehir Belediye (SBB) Başkanı Halit Doğan, şehrin geleceğini sağlam altyapı üzerine inşa ettiklerini söyledi.",
-    "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2026/12/agency/iha/baskan-dogan-samsunumuzun-gelecegini-saglam-altyapi-uzerine-insa-ediyoruz.jpg",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://www.samsunhaber.com/canikte-10-bin-tondan-fazla-asfalt-serildi",
-    "t": "Canik'te 10 bin tondan fazla asfalt serildi",
-    "u": "https://www.samsunhaber.com/canikte-10-bin-tondan-fazla-asfalt-serildi",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T15:08:00+03:00",
-    "desc": "Samsun'un Canik Belediyesi, 2026 yılında yaptığı yol çalışmalarında 10 bin 200 ton asfalt serimi gerçekleştirdi.",
-    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2026/12/asfalt-7.jpg",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdVkzVUNTcXhUQ015TzFkRmt2b1E2bmlQZzdlMU1qcWxwb21LbXRndXlLQjFZcEM1dXFxZDUtRFVISW5neVhZYU1GbFRhaUJUOVJnZWttRU1IT0thenZaeE90WENNdzY2a0RaMEJkeHpsVlZiU1hDM3FSOEM0MzQyeTF6cEtFV0hsSWxSZXVscWMwdDRRTmNz?oc=5",
-    "t": "Samsun'un en fazla büyükbaş hayvan yetiştirilen ilçesi hangisi? - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdVkzVUNTcXhUQ015TzFkRmt2b1E2bmlQZzdlMU1qcWxwb21LbXRndXlLQjFZcEM1dXFxZDUtRFVISW5neVhZYU1GbFRhaUJUOVJnZWttRU1IT0thenZaeE90WENNdzY2a0RaMEJkeHpsVlZiU1hDM3FSOEM0MzQyeTF6cEtFV0hsSWxSZXVscWMwdDRRTmNz?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T12:07:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDFfaHp5ZUk5WVV3SHFnVXlON0F0OHhMY2g4OVRxdllWQ0NWYlRBYWgydmM4b3lNVXQ2NEdEU0FaamdBTkxkTXpMLXg4Vl90QlhjOGZRbmhsSWRaQjRiV25jbmpMdEE2cjBVWUM4eC1ZUEJTcFNkVVEzVFo2YkRfMDNuWGFRUHVEQ2NNaWU0NXNqZ2N4X3Z0bEo5Ui1aYllabmpoSVJFVFo?oc=5",
-    "t": "Samsun'da makine arızası nedeniyle karaya oturan gemi tersaneye çekilecek - Hürriyet",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdDFfaHp5ZUk5WVV3SHFnVXlON0F0OHhMY2g4OVRxdllWQ0NWYlRBYWgydmM4b3lNVXQ2NEdEU0FaamdBTkxkTXpMLXg4Vl90QlhjOGZRbmhsSWRaQjRiV25jbmpMdEE2cjBVWUM4eC1ZUEJTcFNkVVEzVFo2YkRfMDNuWGFRUHVEQ2NNaWU0NXNqZ2N4X3Z0bEo5Ui1aYllabmpoSVJFVFo?oc=5",
-    "src": "Hürriyet",
-    "d": "2026-12-29T11:58:39+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1c3bHItV3pWM2pydFEyU25reF8yd2otZ1JqdHFrTTQzbVVGekFrVDRpNEw4cG1jeDAweXdDVWl6dG1lMS1SamRRaGJVN0dYa2dGWlNVQ0IwR3hscG1ZRVBES0tlb1MxVzhFam95bG1lTDhMN3NBcjVaTUdZUlJYOUgyRFYxZDFzRi1aOHZSNUprTXlXUDVILXlWc0s4aGlKTHlDYTRYOA?oc=5",
-    "t": "Samsun'da makine arızası nedeniyle karaya oturan gemi tersaneye çekilecek - Milliyet",
-    "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1c3bHItV3pWM2pydFEyU25reF8yd2otZ1JqdHFrTTQzbVVGekFrVDRpNEw4cG1jeDAweXdDVWl6dG1lMS1SamRRaGJVN0dYa2dGWlNVQ0IwR3hscG1ZRVBES0tlb1MxVzhFam95bG1lTDhMN3NBcjVaTUdZUlJYOUgyRFYxZDFzRi1aOHZSNUprTXlXUDVILXlWc0s4aGlKTHlDYTRYOA?oc=5",
-    "src": "Milliyet",
-    "d": "2026-12-29T11:58:39+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUNjcnRCVGpETWdaRkdvVWx0X3VMdnJQRkpSWXl2Qy1nSXJnR1VjdTdLUWxsd3JfOE5keDE2b2kxX0FtazNheUozVnQ1MTA5UklnTV9KUXg2cjMxcWJjLVdoMEdteG9fdVJobXc3Vi1pajZCQ2xObUZaVFlKS0hRc2xoUW1YRzBsWWNnOWszMzBBdy14VGJpdzRDWThGenlQZm91elFQbzNCQnd1N1M1MjducWhFSnZJeUVpaUtFTy1Wb3ozajgtU2RzLU9jX0h0LUE?oc=5",
-    "t": "Samsun'da makine arızası nedeniyle karaya oturan gemi tersaneye çekilecek - Habertürk",
-    "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPdUNjcnRCVGpETWdaRkdvVWx0X3VMdnJQRkpSWXl2Qy1nSXJnR1VjdTdLUWxsd3JfOE5keDE2b2kxX0FtazNheUozVnQ1MTA5UklnTV9KUXg2cjMxcWJjLVdoMEdteG9fdVJobXc3Vi1pajZCQ2xObUZaVFlKS0hRc2xoUW1YRzBsWWNnOWszMzBBdy14VGJpdzRDWThGenlQZm91elFQbzNCQnd1N1M1MjducWhFSnZJeUVpaUtFTy1Wb3ozajgtU2RzLU9jX0h0LUE?oc=5",
-    "src": "Habertürk",
-    "d": "2026-12-29T11:58:39+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsungazetesi.com/video/samsunda-trafikte-tehlike-faciaya-ramak-kaldi",
-    "t": "Samsun'da trafikte tehlike! Faciaya ramak kaldı",
-    "u": "https://www.samsungazetesi.com/video/samsunda-trafikte-tehlike-faciaya-ramak-kaldi",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T14:58:00+03:00",
-    "desc": "Samsun'da çevre yolunda ikiye ayrılan güzergâhta bir sürücünün yaptığı tehlikeli manevra araç kamerasına yansıdı.",
-    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2026/12/samsunda-trafikte-tehlike-faciaya-ramak-kaldi-3.jpg",
-    "kat": "Trafik/Kaza"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/samsunda-trafikte-tehlikeli-anlar/248613",
-    "t": "Samsun’da trafikte tehlikeli anlar",
-    "u": "https://www.gazetegercek.com.tr/samsunda-trafikte-tehlikeli-anlar/248613",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T14:56:20+03:00",
-    "desc": "Samsun’da çevre yolunda bir sürücünün yaptığı tehlikeli manevra araç kamerasına yansıdı. Kazaya davetiye çıkaran hareket, trafikte yaşanan dikkatsizliğin boyutunu gözler önüne serdi.",
-    "img": "",
-    "kat": "Trafik/Kaza"
-  },
-  {
-    "id": "https://www.samsuncanlihaber.com/canikte-10-bin-tondan-fazla-asfalt-serildi",
-    "t": "Canik'te 10 bin tondan fazla asfalt serildi",
-    "u": "https://www.samsuncanlihaber.com/canikte-10-bin-tondan-fazla-asfalt-serildi",
-    "src": "Samsun Canlı Haber",
-    "d": "2026-12-29T14:55:46+03:00",
-    "desc": "Samsun'un Canik Belediyesi, 2026 yılında yaptığı yol çalışmalarında 10 bin 200 ton asfalt serimi gerçekleştirdi.",
-    "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2026/12/agency/iha/canikte-10-bin-tondan-fazla-asfalt-serildi.jpg",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/samsun-buyuksehirde-cenaze-ve-mezarlik-hizmetleri-suruyor/248612",
-    "t": "Samsun Büyükşehir’de cenaze ve mezarlık hizmetleri sürüyor",
-    "u": "https://www.gazetegercek.com.tr/samsun-buyuksehirde-cenaze-ve-mezarlik-hizmetleri-suruyor/248612",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T14:49:08+03:00",
-    "desc": "Samsun Büyükşehir Belediyesi, cenaze, nakil, defin, taziye ve mezarlık hizmetlerini yıl boyunca kesintisiz sürdürüyor. Belediye, 2026 yılında il genelinde toplam 9 bin 142 cenaze hizmeti gerçekleştirerek vatandaşların en zor günlerinde yanında oldu.",
-    "img": "",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeWZsdjNoYmpiak5OY2VwWUdqdjJBQkZWUUR6UF9qMFBCWElqc1RBRXJBaWhkYlY0QWRoZ2taNkJJR0t4MVVEUjhpNGpKNFp1MWdSVXl5Ujdzb2pvdEpEcmJmNGtmTlNOTDhkSDh0RV9wR3BRVUZPQkd6N29RbmdvejJR?oc=5",
-    "t": "Samsun'da tehlikeli manevra kamerada! Kazaya davetiye - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPeWZsdjNoYmpiak5OY2VwWUdqdjJBQkZWUUR6UF9qMFBCWElqc1RBRXJBaWhkYlY0QWRoZ2taNkJJR0t4MVVEUjhpNGpKNFp1MWdSVXl5Ujdzb2pvdEpEcmJmNGtmTlNOTDhkSDh0RV9wR3BRVUZPQkd6N29RbmdvejJR?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T11:49:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Trafik/Kaza"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaHdqNVRVQXZlX1ZVdTZnYzAyQjl5MGJDRnBYZzhqWVdaQWZtZDFCOE9RcDhYd3MxYi11LWxHQV9aMkpOYnM1b0UwUFRnWGlaRGFycW5wSVNCRS1tLVhzT0FHSmJ0cmhmcmx5QnRPUnl6dE5NRXdkRHNkRWV0NmZDZHBReWpzZnVDWFgxdWszVFBOM1RPZ3JqdUhoNVRLdFJsNmfSAZwBQVVfeXFMT2lDdXZseGgwWDVRRTRCSHVrcEhpR0FEZ3NJZlVneGJzU2tiNzltV3lzUUdRRGpGOHdMSnY1c0NDTXhpNE1LWVpTWWNwVnE5RVdnZ1lxY3hsSmlBTVAwcVdJYzFSRllwUDY0c1JyZW1CNzJJSExkclM2NjdfNkRKUWx3ZHdNY29IY093NTJyYVFTWFFoTjBDS1lQOENY?oc=5",
-    "t": "Samsun'da çevre yolunda sinyalsiz şerit değiştiren sürücü kazaya davetiye çıkardı - Son Dakika",
-    "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaHdqNVRVQXZlX1ZVdTZnYzAyQjl5MGJDRnBYZzhqWVdaQWZtZDFCOE9RcDhYd3MxYi11LWxHQV9aMkpOYnM1b0UwUFRnWGlaRGFycW5wSVNCRS1tLVhzT0FHSmJ0cmhmcmx5QnRPUnl6dE5NRXdkRHNkRWV0NmZDZHBReWpzZnVDWFgxdWszVFBOM1RPZ3JqdUhoNVRLdFJsNmfSAZwBQVVfeXFMT2lDdXZseGgwWDVRRTRCSHVrcEhpR0FEZ3NJZlVneGJzU2tiNzltV3lzUUdRRGpGOHdMSnY1c0NDTXhpNE1LWVpTWWNwVnE5RVdnZ1lxY3hsSmlBTVAwcVdJYzFSRllwUDY0c1JyZW1CNzJJSExkclM2NjdfNkRKUWx3ZHdNY29IY093NTJyYVFTWFFoTjBDS1lQOENY?oc=5",
-    "src": "Son Dakika",
-    "d": "2026-12-29T11:46:08+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Trafik/Kaza"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1R3VDE5aVpVVGZsZFE0c1A5RG85LVBYRUlyNGhVOFBmSTU0T3AzdGh1VVFIVVYwNmZKU3c3X2xvSE1CWXRHM2RoMHd5RGdRazhMVUw3aDQ4UWJITk5mMlNxVzhFTk1KZlRnTU1lc2xJQVFTRUV2ZWF2eGVyb0pFRWwtRnJzVzRiekl0QTJvUlJoZXU3bUhLMlJUSHNyY1kwYjBIeFExUzh4RG9VTTFDVDFxenlkbjRIZGlMX0lLZ2VFakhOOU80V1ZjV0tLQ3VB?oc=5",
-    "t": "Samsun’da belediye çalışanlara yılbaşı müjdesi! İkramiye miktarı iki katına çıkarıldı - Gazete Vatan",
-    "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPb1R3VDE5aVpVVGZsZFE0c1A5RG85LVBYRUlyNGhVOFBmSTU0T3AzdGh1VVFIVVYwNmZKU3c3X2xvSE1CWXRHM2RoMHd5RGdRazhMVUw3aDQ4UWJITk5mMlNxVzhFTk1KZlRnTU1lc2xJQVFTRUV2ZWF2eGVyb0pFRWwtRnJzVzRiekl0QTJvUlJoZXU3bUhLMlJUSHNyY1kwYjBIeFExUzh4RG9VTTFDVDFxenlkbjRIZGlMX0lLZ2VFakhOOU80V1ZjV0tLQ3VB?oc=5",
-    "src": "Gazete Vatan",
-    "d": "2026-12-29T11:45:42+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVMwZFZ5WGUxWmZpTVZvbE1tUk90aElmTlFLZEY5VVJ1LW55b2xXS2NzNnBkaXNWYmhXaGZTTldZWVJ4T0lfX0E3dE5JUFBuRWZ6VEhMUWcxdWoycW56TkNRUDRLenN0Zk93RGFnX2J2N0Q0ZDJBSVhjeFVFVko3dDdJUWwyUEJLN2VlWVZVbFp1RnF6T0RTUG9BYzZpdjgwTG9ZdG1OTDZKdDQ?oc=5",
-    "t": "Samsun'da tehlikeli manevra kameraya yansıdı - Habertürk",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMVMwZFZ5WGUxWmZpTVZvbE1tUk90aElmTlFLZEY5VVJ1LW55b2xXS2NzNnBkaXNWYmhXaGZTTldZWVJ4T0lfX0E3dE5JUFBuRWZ6VEhMUWcxdWoycW56TkNRUDRLenN0Zk93RGFnX2J2N0Q0ZDJBSVhjeFVFVko3dDdJUWwyUEJLN2VlWVZVbFp1RnF6T0RTUG9BYzZpdjgwTG9ZdG1OTDZKdDQ?oc=5",
-    "src": "Habertürk",
-    "d": "2026-12-29T11:44:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQakpuc3BPSENuZnJ6ZVlYOHFDaEc3UlJtSHhFdTVvVHRBeWN4WUd4SURTSmhzSDZ3MlplQzZJMjhVVTc0NGpTTlhVTXMweUVUVnRONVZOeWFsajMxUG1rV1hSMFhwZHNiX3BBbk9GdWU3UkJsQThUUXJlM3N5aXRPRm1FYk9aV0tXV1JDbU52VmRzMDBEOGljeWRB?oc=5",
-    "t": "Samsun’da tehlikeli manevra kameraya yansıdı - İhlas Haber Ajansı",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQakpuc3BPSENuZnJ6ZVlYOHFDaEc3UlJtSHhFdTVvVHRBeWN4WUd4SURTSmhzSDZ3MlplQzZJMjhVVTc0NGpTTlhVTXMweUVUVnRONVZOeWFsajMxUG1rV1hSMFhwZHNiX3BBbk9GdWU3UkJsQThUUXJlM3N5aXRPRm1FYk9aV0tXV1JDbU52VmRzMDBEOGljeWRB?oc=5",
-    "src": "İhlas Haber Ajansı",
-    "d": "2026-12-29T11:43:40+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLTVZNmtPUUFoRGQ3bWE4ZVVkVWtLXzJhYkF6azdocmhueHJUMUJ5VlRyeTd1bmZOeFNtR2k5OERybks0bmp4MlR5cEg5OUg1MTl2X2tld0tnWGRvMEVfRzFWbk8wOTRJTTNwYnVZMTZVQXI1QmgtU0ZBanBKYmtpempVZjR0RFREYmZWNg?oc=5",
-    "t": "Samsun’da Tehlikeli Manevra Kameraya Yansıdı - Bafra Haber",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLTVZNmtPUUFoRGQ3bWE4ZVVkVWtLXzJhYkF6azdocmhueHJUMUJ5VlRyeTd1bmZOeFNtR2k5OERybks0bmp4MlR5cEg5OUg1MTl2X2tld0tnWGRvMEVfRzFWbk8wOTRJTTNwYnVZMTZVQXI1QmgtU0ZBanBKYmtpempVZjR0RFREYmZWNg?oc=5",
-    "src": "Bafra Haber",
-    "d": "2026-12-29T11:43:40+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsunhaber.com/samsunda-uyusturucu-ticareti-davasinda-karar-2-saniga-hapis-cezasi",
-    "t": "Samsun'da uyuşturucu ticareti davasında karar! 2 sanığa hapis cezası",
-    "u": "https://www.samsunhaber.com/samsunda-uyusturucu-ticareti-davasinda-karar-2-saniga-hapis-cezasi",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T14:23:00+03:00",
-    "desc": "Samsun'da uyuşturucu ticareti suçundan yargılanan iki sanık hakkında mahkeme kararını verdi. Sanıklardan biri 6 yıl 15 gün, diğeri ise 2 yıl 3 ay 15 gün hapis cezasına çarptırıldı.",
-    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2026/12/hapis-155.jpg",
-    "kat": "Asayiş"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcW9RQ2drbHczVzFJN2pFcEREUWFxcEJmZHprM1RxSngzWEE5QjFpS0UzQU14b1B5dVp5NmJEUmJWdUdtUThfMTdjR212bXdNNFZ2WUdkTEkyM2diZjhQYW9BazRXMU1YNk5NSUVSWXJRTEV0QTlZcmtxU1BZNHlpLTc5N2NGa1B5Tk95cEtVNlE4cFo3SzFKOUl3?oc=5",
-    "t": "Samsun'da uyuşturucu ticareti davasında karar! 2 sanığa hapis cezası - Samsun Haber",
-    "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcW9RQ2drbHczVzFJN2pFcEREUWFxcEJmZHprM1RxSngzWEE5QjFpS0UzQU14b1B5dVp5NmJEUmJWdUdtUThfMTdjR212bXdNNFZ2WUdkTEkyM2diZjhQYW9BazRXMU1YNk5NSUVSWXJRTEV0QTlZcmtxU1BZNHlpLTc5N2NGa1B5Tk95cEtVNlE4cFo3SzFKOUl3?oc=5",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T11:23:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Asayiş"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTG9pOEthM3lSeG94eVAxcVZOYkdVWFdNTUFaMnpPTktGUjhteXVGVG1QLTMzYi1qV2ZyNW5mdTFXOERiSU1XaGVwUzBaamZkZDg1NFZvNEp2NkRpVE5kMGtnYXlYWFR1ZU9vTlhmYnA5VDZjZnpZcUVfU0ZpdG1zblgyZktadkE5V2F1TzFvSm9mTldEc29YNXNqY2ZDOUFQ?oc=5",
-    "t": "Samsun'da yeni yıl için 8 bin 538 personel görev yapacak - DHA | Demirören Haber Ajansı",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTG9pOEthM3lSeG94eVAxcVZOYkdVWFdNTUFaMnpPTktGUjhteXVGVG1QLTMzYi1qV2ZyNW5mdTFXOERiSU1XaGVwUzBaamZkZDg1NFZvNEp2NkRpVE5kMGtnYXlYWFR1ZU9vTlhmYnA5VDZjZnpZcUVfU0ZpdG1zblgyZktadkE5V2F1TzFvSm9mTldEc29YNXNqY2ZDOUFQ?oc=5",
-    "src": "DHA | Demirören Haber Ajansı",
-    "d": "2026-12-29T11:20:10+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsungazetesi.com/video/samsunda-adliye-kavsaginda-zincirleme-trafik-kazasi",
-    "t": "Samsun'da Adliye Kavşağı'nda zincirleme trafik kazası!",
-    "u": "https://www.samsungazetesi.com/video/samsunda-adliye-kavsaginda-zincirleme-trafik-kazasi",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T14:20:00+03:00",
-    "desc": "SAMSUN HABER... Samsun'un İlkadım ilçesi Kılıçdede Mahallesi'nde bulunan Adliye Kavşağı'nda üç aracın karıştığı zincirleme trafik kazası meydana geldi.",
-    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2026/12/samsunda-adliye-kavsaginda-zincirleme-kaza6.jpg",
-    "kat": "Trafik/Kaza"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDJMVGVxajRMUEVjM0o2TnlrV2p0elhXY0M3bDVNSXBaUkxHSUZXSEl5SFYwdllPei1mbmZlSE40UG1xcGt4akFmQTFzUEtKSGY0NXJLTDhwbFMyd0RwYmRKQzZKVlYxa0lfb3NMS2dSWkRLMTJ4cDk1SXJpT1Fjc3VsbEtHbE1TTmRrcw?oc=5",
-    "t": "Samsun'da Adliye Kavşağı'nda zincirleme trafik kazası! - Samsun Canlı Haber",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMDJMVGVxajRMUEVjM0o2TnlrV2p0elhXY0M3bDVNSXBaUkxHSUZXSEl5SFYwdllPei1mbmZlSE40UG1xcGt4akFmQTFzUEtKSGY0NXJLTDhwbFMyd0RwYmRKQzZKVlYxa0lfb3NMS2dSWkRLMTJ4cDk1SXJpT1Fjc3VsbEtHbE1TTmRrcw?oc=5",
-    "src": "Samsun Canlı Haber",
-    "d": "2026-12-29T11:20:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Trafik/Kaza"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/samsunun-17-ilcesinde-3-milyon-455-bin-metrelik-altyapi-hamlesi/248608",
-    "t": "Samsun’un 17 ilçesinde 3 milyon 455 bin metrelik altyapı hamlesi",
-    "u": "https://www.gazetegercek.com.tr/samsunun-17-ilcesinde-3-milyon-455-bin-metrelik-altyapi-hamlesi/248608",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T14:19:28+03:00",
-    "desc": "Samsun Büyükşehir Belediyesi, 17 ilçede altyapı yatırımlarını sürdürüyor. Başkan Halit Doğan’ın Nisan 2024’te göreve başlamasından bu yana SASKİ ekipleri tarafından içme suyu, kanalizasyon, yağmur suyu hatları ve asbest boru değişimi kapsamında toplam 3 milyon 455 bin 112 metrelik çalışma tamamlandı.",
-    "img": "",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://www.dengegazetesi.com.tr/samsunspordan-cagri-210841h.htm",
-    "t": "Samsunspor'dan çağrı",
-    "u": "https://www.dengegazetesi.com.tr/samsunspordan-cagri-210841h.htm",
-    "src": "Denge Gazetesi",
-    "d": "2026-12-29T14:18:00+03:00",
-    "desc": "Samsunspor Kulübü, Filistin'de yaşananlara dikkat çekmek ve Filistin halkını unutturmamak amacıyla 1 Ocak 2027 tarihinde İstanbul Galata Köprüsü'nde düzenlenecek buluşmaya katılım çağrısında bulundu.",
-    "img": "https://d.dengegazetesi.com.tr/news/255369.jpg",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU1VWcTBXRFUxTlFTR1I2dUZ1Rl91Q3Bxa2lzMXRSX1N3WEJGcE9iRVJmazliMWhybjJkcjZ3RXVRUW12dUdYUEU2cTc4NGVQYkItUzFVc2E1S1dmRXFnWEc1SkZnSDZLY2o3ME91NEdKVHpUN0VyMTFCRUptYWV5dWdvaWQzVWFSXzdQQXFSOVc?oc=5",
-    "t": "Samsun'un 17 ilçesinde 3,4 milyon metrelik altyapı hamlesi - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPU1VWcTBXRFUxTlFTR1I2dUZ1Rl91Q3Bxa2lzMXRSX1N3WEJGcE9iRVJmazliMWhybjJkcjZ3RXVRUW12dUdYUEU2cTc4NGVQYkItUzFVc2E1S1dmRXFnWEc1SkZnSDZLY2o3ME91NEdKVHpUN0VyMTFCRUptYWV5dWdvaWQzVWFSXzdQQXFSOVc?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T11:15:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlVFNEZubzJFSS1NOW9fbkxaNjd0T0RJc0Y5YWZHOVJKU2hKMGNSc3dpYWxBbzYxMzNkNTVuaXREY1lNUTFOTzhJaWFuU25hY2tJcUJhT2FqMDctbzdyeGNyRTRjWjRrd3ZrNFRGWGlWeU9lenRZeXpOaXBRSFE2Nm9HNXVSRHRrUW4yMkJqS0ppU2pLMmZMWncwUmZLMTlkQWEySExIanE?oc=5",
-    "t": "Masal Minderi projesinin durağı Bafra İlçe Sağlık Müdürlüğü oldu - Kızılırmak Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdlVFNEZubzJFSS1NOW9fbkxaNjd0T0RJc0Y5YWZHOVJKU2hKMGNSc3dpYWxBbzYxMzNkNTVuaXREY1lNUTFOTzhJaWFuU25hY2tJcUJhT2FqMDctbzdyeGNyRTRjWjRrd3ZrNFRGWGlWeU9lenRZeXpOaXBRSFE2Nm9HNXVSRHRrUW4yMkJqS0ppU2pLMmZMWncwUmZLMTlkQWEySExIanE?oc=5",
-    "src": "Kızılırmak Gazetesi",
-    "d": "2026-12-29T11:12:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Sağlık"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/samsun-trabzonsporlular-derneginden-isyan/248606",
-    "t": "Samsun Trabzonsporlular Derneği'nden isyan",
-    "u": "https://www.gazetegercek.com.tr/samsun-trabzonsporlular-derneginden-isyan/248606",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T13:50:55+03:00",
-    "desc": "Samsun'da faaliyet gösteren Trabzonsporlular derneği şehirden destek alamadıkları için isyan edercesine bir paylaşım yaptı.",
-    "img": "",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmh2NEtaSDNSTWl5dGRNZGRYSkpkeHk2TGRkM0lsOVcyS2dkelgtakdiVmJjb3EzQXM3UVVGVHVSTkd0aVh4UEdWeWdoMV84UHNxY3JlNkhZaEJ0Yk05akVYSk13cl83S2s3akNTaEc3N1pVd0dlSEwtM3lMWW1PeEVfbzhLZzJaazdTY1ZGQnlGYjQzSzU3WVN2dTFlREp1TXNGTlJoUUR5VTFpYU4xRnYxbEVXam8?oc=5",
-    "t": "Samsun'da yılbaşında 8 bin 538 personel görev yapacak - Habertürk",
-    "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQmh2NEtaSDNSTWl5dGRNZGRYSkpkeHk2TGRkM0lsOVcyS2dkelgtakdiVmJjb3EzQXM3UVVGVHVSTkd0aVh4UEdWeWdoMV84UHNxY3JlNkhZaEJ0Yk05akVYSk13cl83S2s3akNTaEc3N1pVd0dlSEwtM3lMWW1PeEVfbzhLZzJaazdTY1ZGQnlGYjQzSzU3WVN2dTFlREp1TXNGTlJoUUR5VTFpYU4xRnYxbEVXam8?oc=5",
-    "src": "Habertürk",
-    "d": "2026-12-29T10:50:46+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Sağlık"
-  },
-  {
-    "id": "https://www.samsunhaber.com/arac-sahiplerini-ilgilendiren-gelisme-benzin-ve-motorine-otv-zammi-yapilmayabilir",
-    "t": "Araç sahiplerini ilgilendiren gelişme! Benzin ve motorine ÖTV zammı yapılmayabilir",
-    "u": "https://www.samsunhaber.com/arac-sahiplerini-ilgilendiren-gelisme-benzin-ve-motorine-otv-zammi-yapilmayabilir",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T13:45:00+03:00",
-    "desc": "Yeni yıl öncesinde milyonlarca araç sahibini ilgilendiren akaryakıt düzenlemesi gündeme geldi. Hazine ve Maliye Bakanlığının, Ocak 2027'de benzin ve motorine uygulanması öngörülen otomatik ÖTV artışını yapmamayı planladığı öğrenildi.",
-    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2026/12/zam-178.jpg",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://www.dengegazetesi.com.tr/altyapi-ve-kamulastirma-calismalari-gorusuldu-210823h.htm",
-    "t": "Altyapı ve kamulaştırma çalışmaları görüşüldü",
-    "u": "https://www.dengegazetesi.com.tr/altyapi-ve-kamulastirma-calismalari-gorusuldu-210823h.htm",
-    "src": "Denge Gazetesi",
-    "d": "2026-12-29T13:45:00+03:00",
-    "desc": "Samsun Valisi Orhan Tavlı başkanlığında, Yakakent Su Ürünleri İşleme İhtisas Organize Sanayi Bölgesi’nin (OSB) Yönetim Kurulu Toplantısı gerçekleştirildi. Toplantıda, OSB’de devam eden çalışmalar, kamulaştırma işlemleri ve yatırım başvuruları ele alındı.",
-    "img": "https://d.dengegazetesi.com.tr/news/255350.jpg",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://www.dengegazetesi.com.tr/atakumda-kis-voleybol-okulu-kayitlari-basladi-210822h.htm",
-    "t": "Atakum'da Kış Voleybol Okulu kayıtları başladı",
-    "u": "https://www.dengegazetesi.com.tr/atakumda-kis-voleybol-okulu-kayitlari-basladi-210822h.htm",
-    "src": "Denge Gazetesi",
-    "d": "2026-12-29T13:42:13+03:00",
-    "desc": "Atakum Belediyesinin çocukların sportif gelişimlerine katkı sunmak amacıyla düzenleyeceği voleybol kursları için kayıtlar başladı.",
-    "img": "https://d.dengegazetesi.com.tr/news/255349.jpg",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDNHVE9RZzdzMGNlV1pZTFpHbDZqa0JMcThhUzB3YVprcU5mZ182TDl1QWpTZkFTUGJESW5WeXBTZUFSby10TmZkaFlqTGw1M1RDRkFlS2R3NEtDYnU4VzF0SGRtcXhfYTZKaFpoWVhqZ1paMXZBREpRM2xYS0VXR3YwdWZiYkc4WDRLT1dzbVdyeU5saWRBQ2VhQmMteU5jODVaWDhB?oc=5",
-    "t": "Samsun’da 4 ilçede uyuşturucu operasyonu: 151 bin 852 hap ele geçirildi - Bölgenin Sesi Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQVDNHVE9RZzdzMGNlV1pZTFpHbDZqa0JMcThhUzB3YVprcU5mZ182TDl1QWpTZkFTUGJESW5WeXBTZUFSby10TmZkaFlqTGw1M1RDRkFlS2R3NEtDYnU4VzF0SGRtcXhfYTZKaFpoWVhqZ1paMXZBREpRM2xYS0VXR3YwdWZiYkc4WDRLT1dzbVdyeU5saWRBQ2VhQmMteU5jODVaWDhB?oc=5",
-    "src": "Bölgenin Sesi Gazetesi",
-    "d": "2026-12-29T10:41:07+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Asayiş"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOFJFVmtGWUV2NzFYdDB6ZzNCZldsZUhEMUxWTWIzZEF5RUgxajVDcjVFajZzanhJWHpNMXFmcmtPcW1aZk5YMzNhVlE3VWp4Ylc0M0RSSkhaT0U4S0JHRGZVU2Y1Q0dUaEI0amlYYmNsWUtZQ0tQeFlnbXp1X1RBcHpzQlRWYS1aVTlN?oc=5",
-    "t": "Samsun'da Karadeniz'in ilk cadde AVM'si için geri sayım! - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOFJFVmtGWUV2NzFYdDB6ZzNCZldsZUhEMUxWTWIzZEF5RUgxajVDcjVFajZzanhJWHpNMXFmcmtPcW1aZk5YMzNhVlE3VWp4Ylc0M0RSSkhaT0U4S0JHRGZVU2Y1Q0dUaEI0amlYYmNsWUtZQ0tQeFlnbXp1X1RBcHpzQlRWYS1aVTlN?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T10:33:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTTg3R0lXc2REbnhwVnhtemhwa2s4Y0dvZWc4Z3hKZGpSV3FlRERPUXUtOU85Nm1hc0RYcmdhNFRWNjNfbEVSMkdBbnNYRjMtX0pqazlaRldyNmI0YjNDSktjUk1PRXJXWnpRRTFfeUJtcUY1MWhpLVFrbV8zc05fUE54YjY5QmVMNVAyOQ?oc=5",
-    "t": "Bafra'da buğday ekimi hava şartları nedeniyle geç başladı - Samsun Haber",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQTTg3R0lXc2REbnhwVnhtemhwa2s4Y0dvZWc4Z3hKZGpSV3FlRERPUXUtOU85Nm1hc0RYcmdhNFRWNjNfbEVSMkdBbnNYRjMtX0pqazlaRldyNmI0YjNDSktjUk1PRXJXWnpRRTFfeUJtcUY1MWhpLVFrbV8zc05fUE54YjY5QmVMNVAyOQ?oc=5",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T10:27:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsunhaber.com/bafrada-bugday-ekimi-hava-sartlari-nedeniyle-gec-basladi",
-    "t": "Bafra'da buğday ekimi hava şartları nedeniyle geç başladı",
-    "u": "https://www.samsunhaber.com/bafrada-bugday-ekimi-hava-sartlari-nedeniyle-gec-basladi",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T13:27:00+03:00",
-    "desc": "Samsun'da kış şartları ve yağışlar nedeniyle buğday ekimi neredeyse 1 ay sarktı. Bafra Ovası'ndaki çiftçiler, yağışların ardından geç de olsa buğday tohumlarını toprakla buluşturmaya başladı.",
-    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2026/12/bafra-53.jpg",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsunhaber.com/video/bafrada-bugday-ekimi-hava-sartlari-nedeniyle-gec-basladi",
-    "t": "Bafra'da buğday ekimi hava şartları nedeniyle geç başladı",
-    "u": "https://www.samsunhaber.com/video/bafrada-bugday-ekimi-hava-sartlari-nedeniyle-gec-basladi",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T13:26:00+03:00",
-    "desc": "Samsun'da kış şartları ve yağışlar nedeniyle buğday ekimi neredeyse 1 ay sarktı. Bafra Ovası'ndaki çiftçiler, yağışların ardından geç de olsa buğday tohumlarını toprakla buluşturmaya başladı.",
-    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2026/12/bafra-53.jpg",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/iste-samsunun-kalkinma-raporu/248602",
-    "t": "İşte Samsun’un kalkınma raporu!",
-    "u": "https://www.gazetegercek.com.tr/iste-samsunun-kalkinma-raporu/248602",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T13:24:05+03:00",
-    "desc": "Samsun, sağlık ve ulaşımda Türkiye'nin ilk 20 ili arasında yer almasına rağmen elindeki kaynağı ekonomik performansa dönüştürmede 81 il içinde 58. sırada kaldı",
-    "img": "",
-    "kat": "Ekonomi"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX3lmU2NTSUUzU0JMNXVpemFVX3QxTDF6MU1KbGtZeE9MdzZ2eHRkUl94OGw5dFhpakdLS2JnMEl1cXl0Y0ltdjVkTzBBTnFrWmlTbzV0ODBud01tSkxHRUlQaHRRYjJJSzdiQnNPUzMwR1JTMUlTMmhfNjRJbGxJcDF2YU84R0h6YW9Z?oc=5",
-    "t": "Mall Of Samsun projesi hakkında yeni gelişme - Gazete Gerçek",
-    "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX3lmU2NTSUUzU0JMNXVpemFVX3QxTDF6MU1KbGtZeE9MdzZ2eHRkUl94OGw5dFhpakdLS2JnMEl1cXl0Y0ltdjVkTzBBTnFrWmlTbzV0ODBud01tSkxHRUlQaHRRYjJJSzdiQnNPUzMwR1JTMUlTMmhfNjRJbGxJcDF2YU84R0h6YW9Z?oc=5",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T10:22:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/mall-of-samsun-projesi-hakkinda-yeni-gelisme/248603",
-    "t": "Mall Of Samsun projesi hakkında yeni gelişme",
-    "u": "https://www.gazetegercek.com.tr/mall-of-samsun-projesi-hakkinda-yeni-gelisme/248603",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T13:22:00+03:00",
-    "desc": "Samsun'da eski Makro AVM'nin olduğu alana yapılacak Mall Of Samsun AVM ve Konut projesinin ÇED başvurusu onaylandı.",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/ustadan-avmler-ve-restaronlarin-neden-dolu-oldugu-ile-ilgili-dikkat-ceken-tespit/248599",
-    "t": "Usta'dan AVM'ler ve restaronların neden dolu olduğu ile ilgili dikkat çeken tespit",
-    "u": "https://www.gazetegercek.com.tr/ustadan-avmler-ve-restaronlarin-neden-dolu-oldugu-ile-ilgili-dikkat-ceken-tespit/248599",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T13:07:14+03:00",
-    "desc": "İYİ Parti Genel Başkan Yardımcısı ve Samsun Milletvekili Erhan Usta, AVM'ler, kafeler ve restoranların neden ağzına kadar dolu olduğuna ilişkin dikkat çeken bir tespitte bulundu.",
-    "img": "",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/omude-ogrenciler-linol-baski-yontemiyle-ozgun-eserler-uretiyor/248598",
-    "t": "OMÜ'de öğrenciler linol baskı yöntemiyle özgün eserler üretiyor",
-    "u": "https://www.gazetegercek.com.tr/omude-ogrenciler-linol-baski-yontemiyle-ozgun-eserler-uretiyor/248598",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T13:03:39+03:00",
-    "desc": "Ondokuz Mayıs Üniversitesi (OMÜ) Eğitim Fakültesi Güzel Sanatlar Eğitimi Bölümü öğrencileri, baskı resim dersleri kapsamında yüksek baskı tekniği olan linol baskı tekniğiyle özgün eserler üretiyor.",
-    "img": "",
-    "kat": "Eğitim"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/samsunda-yeni-yil-alarmi-8-bin-538-personel-sahada-olacak/248596",
-    "t": "Samsun’da yeni yıl alarmı! 8 bin 538 personel sahada olacak",
-    "u": "https://www.gazetegercek.com.tr/samsunda-yeni-yil-alarmi-8-bin-538-personel-sahada-olacak/248596",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T13:03:28+03:00",
-    "desc": "Samsun’da 2027 yılına huzur ve güven içerisinde girilmesi amacıyla 8 bin 538 personelle yeni yıl tedbirleri alındı. Vali Orhan Tavlı başkanlığında gerçekleştirilen toplantıda, kent genelinde uygulanacak güvenlik, trafik ve asayiş önlemleri değerlendirildi.",
-    "img": "",
-    "kat": "Trafik/Kaza"
-  },
-  {
-    "id": "https://www.gazetegercek.com.tr/samsunda-40-dukkandan-geriye-sadece-9-aile-kaldi/248597",
-    "t": "Samsun’da 40 dükkandan geriye sadece 9 aile kaldı!",
-    "u": "https://www.gazetegercek.com.tr/samsunda-40-dukkandan-geriye-sadece-9-aile-kaldi/248597",
-    "src": "Gazete Gerçek",
-    "d": "2026-12-29T12:59:25+03:00",
-    "desc": "Samsun'un Alaçam ilçesindeki Umutlu Mahallesi'nde, geçmişte yaklaşık 40 dükkânda yapılan geleneksel demircilik mesleği, bugün 9 ailenin emeğiyle geleceğe taşınıyor.",
-    "img": "",
-    "kat": "Sağlık"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3ZYWE4wSHlFMHhUV2FfTU8xTVlOc2stSjVmeVRUV0hMUElMajRvblNIS2wtR2I3TGE2UkNQN1Q5QUtuM3o4NjN1M2FuMlZyNUN0UGpSZXg3WDc3T1J3Q1VIbGVVSWVTZTY1anZZZ005dEZvYldzcnBLQ3hpLTFQYldlMXl4MFBsWFdaX3J3UXdMUFVwZVAzSUtaQ0tTTFV3TWdzeFpZclE?oc=5",
-    "t": "Samsun’daki 801 yıllık anıt ağaç ‘altın beşik’ rivayeti ile ilgi çekiyor - Gezelim",
-    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOX3ZYWE4wSHlFMHhUV2FfTU8xTVlOc2stSjVmeVRUV0hMUElMajRvblNIS2wtR2I3TGE2UkNQN1Q5QUtuM3o4NjN1M2FuMlZyNUN0UGpSZXg3WDc3T1J3Q1VIbGVVSWVTZTY1anZZZ005dEZvYldzcnBLQ3hpLTFQYldlMXl4MFBsWFdaX3J3UXdMUFVwZVAzSUtaQ0tTTFV3TWdzeFpZclE?oc=5",
-    "src": "Gezelim",
-    "d": "2026-12-29T09:56:34+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa25DTVpLT2wzaDN6QlpESU00R05nY29TSE5JVnVLMXVkdDVqd1doQ01yUXVXVUllb19IQVZKVzJYY2hnVEY2bzZIN3NaX0p4TzZ6V0JaXzN0VGhsN2NYMG1vVVlUc3ZPN0JSdUEtU3JLU3FQRUVQWlV6ZWtoNEJfQzJRdjJORjgwSmU3NDhHcw?oc=5",
-    "t": "Samsun'da yeni yıl için 8 bin 538 personel görev yapacak - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOa25DTVpLT2wzaDN6QlpESU00R05nY29TSE5JVnVLMXVkdDVqd1doQ01yUXVXVUllb19IQVZKVzJYY2hnVEY2bzZIN3NaX0p4TzZ6V0JaXzN0VGhsN2NYMG1vVVlUc3ZPN0JSdUEtU3JLU3FQRUVQWlV6ZWtoNEJfQzJRdjJORjgwSmU3NDhHcw?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T09:56:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRE96VS1zaFRWVnhoY1h4WlJub1RPbm0wTy1OVDQ5WllhRGJZRXhLbXk2RTRMODdUb0R3MWxjX1d6ZlNJUS0zVWtpSWJKSlRBM1JkZzhoRmU3dXUydFBYMzlQaWJ5N2plc2tSdExRQ2Rieno1OXBzSGpIRjZDWjBJX2NRTTBTeVI3ZUgtQ0JCRFBOSi1OT1EtbVFNNzEwVTlzZXZYLXhxaS1WWEN6R0pES0k1T2JCSGVvbEVEeW8weDRIQ1k?oc=5",
-    "t": "İstanbul'dan Samsun'a döndü, çiftçiliğe başladı! Gözü temmuz ayında, tek beklentisi var - Gazete Vatan",
-    "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNRE96VS1zaFRWVnhoY1h4WlJub1RPbm0wTy1OVDQ5WllhRGJZRXhLbXk2RTRMODdUb0R3MWxjX1d6ZlNJUS0zVWtpSWJKSlRBM1JkZzhoRmU3dXUydFBYMzlQaWJ5N2plc2tSdExRQ2Rieno1OXBzSGpIRjZDWjBJX2NRTTBTeVI3ZUgtQ0JCRFBOSi1OT1EtbVFNNzEwVTlzZXZYLXhxaS1WWEN6R0pES0k1T2JCSGVvbEVEeW8weDRIQ1k?oc=5",
-    "src": "Gazete Vatan",
-    "d": "2026-12-29T09:51:41+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsunhaber.com/ehliyet-ve-pasaport-ucretlerine-yuzde-2783-zam-iste-2027-yilinda-odenecek-yeni-ucretler",
-    "t": "Ehliyet ve pasaport ücretlerine yüzde 27,83 zam! İşte 2027 yılında ödenecek yeni ücretler",
-    "u": "https://www.samsunhaber.com/ehliyet-ve-pasaport-ucretlerine-yuzde-2783-zam-iste-2027-yilinda-odenecek-yeni-ucretler",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T12:42:00+03:00",
-    "desc": "Yeni yıl öncesinde ehliyet ve pasaport ücretlerine yapılacak zam nedeniyle nüfus müdürlüklerinde yoğunluk yaşanıyor. Yüzde 27,83'lük artışla birlikte 10 yıllık pasaportun toplam maliyeti 18 bin 867 TL'yi aşarken B sınıfı ehliyet harcı 8 bin 634 TL'ye yükselecek.",
-    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2026/12/ehliyet-12.jpg",
-    "kat": "Ekonomi"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlBrS1RrQktPM1phbkpPdURjZkpKQlB2cmlqakh1c0JmZm4zazJRT29NNF9fLW8yNmNMRWFSTDR6Yk1vTkhyV2lrR240X0xDVHZLdi05MGFOY19Gb012OHhCamhMN1JYUF9YdjVDaGhXMVBLNEhYN1JnaXhKay1mdkRBM3o1ejJqNUVyNnpCb29qd2dDbmxwNk9PcV8tdWdSYjRKMW1tNXpTUjQ?oc=5",
-    "t": "Bafra’da buğday ekimi hava şartları nedeniyle geç başladı - İhlas Haber Ajansı",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWlBrS1RrQktPM1phbkpPdURjZkpKQlB2cmlqakh1c0JmZm4zazJRT29NNF9fLW8yNmNMRWFSTDR6Yk1vTkhyV2lrR240X0xDVHZLdi05MGFOY19Gb012OHhCamhMN1JYUF9YdjVDaGhXMVBLNEhYN1JnaXhKay1mdkRBM3o1ejJqNUVyNnpCb29qd2dDbmxwNk9PcV8tdWdSYjRKMW1tNXpTUjQ?oc=5",
-    "src": "İhlas Haber Ajansı",
-    "d": "2026-12-29T09:37:21+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.gazetearena.com/video/samsunda-cini-sanatiyla-hayata-yeniden-tutundu",
-    "t": "Samsun'da çini sanatıyla hayata yeniden tutundu",
-    "u": "https://www.gazetearena.com/video/samsunda-cini-sanatiyla-hayata-yeniden-tutundu",
-    "src": "Gazete Arena",
-    "d": "2026-12-29T12:28:00+03:00",
-    "desc": "Yaklaşık 10 yıl önce geçirdiği trafik kazasında beyin kanaması yaşayan ve bacakları kırılan 56 yaşındaki Suna Akbaş, Samsun'da katıldığı çini kursuyla hayata daha sıkı tutunuyor.",
-    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2026/12/samsunda-cini-sanati.jpg",
-    "kat": "Trafik/Kaza"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFVGTDFGdUwwWmpoVlc1bHhyVkoxakVrSFJoNjJHSncta3EyTWtsdHF3bE54N204ZVhkRWhjMkZUMHVxT21JaERBSlhLSkJwR0JCRl9Cem5wbkJVNWJqU2p2V1hRQ05UZ3ktQmwxOHJqczFFMVlCTEVtdEtBRTlKcDNlS0lKdVNUd01hdA?oc=5",
-    "t": "Samsun polisinden hayat kurtaran kan bağışı - Kızılırmak Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObFVGTDFGdUwwWmpoVlc1bHhyVkoxakVrSFJoNjJHSncta3EyTWtsdHF3bE54N204ZVhkRWhjMkZUMHVxT21JaERBSlhLSkJwR0JCRl9Cem5wbkJVNWJqU2p2V1hRQ05UZ3ktQmwxOHJqczFFMVlCTEVtdEtBRTlKcDNlS0lKdVNUd01hdA?oc=5",
-    "src": "Kızılırmak Gazetesi",
-    "d": "2026-12-29T09:22:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Asayiş"
-  },
-  {
-    "id": "https://www.dengegazetesi.com.tr/murat-sandikcidan-adnan-bahadira-ziyaret-210821h.htm",
-    "t": "Murat Sandıkçı'dan Adnan Bahadır'a ziyaret",
-    "u": "https://www.dengegazetesi.com.tr/murat-sandikcidan-adnan-bahadira-ziyaret-210821h.htm",
-    "src": "Denge Gazetesi",
-    "d": "2026-12-29T12:15:00+03:00",
-    "desc": "Demirören Haber Ajansı (DHA) Samsun Bölge Müdürü ve Türkiye Spor Yazarları Derneği (TSYD) Samsun Şube Başkanı Murat Sandıkçı, Denge Medya Grubu Başkanı Adnan Bahadır'ı ziyaret etti.",
-    "img": "https://d.dengegazetesi.com.tr/news/255348.jpg",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnk4ZUV3RTN0c2ptcVNUWk93V182ZzJEQ2RFUFctOGZqYm1ZSkc2bnpUdFc0WjJiNkNwbVlQRWI3OGEzZFZRQzd5M0pyX0lKd2xFc0hkN0dvZTc5UXNLX0J1ZTRzY2VuV05QaDMtLTRvWWxYMU14Rkc0QzcwMTFrSzdIZVdhRGdhV3g3TkNn?oc=5",
-    "t": "Samsun'un en geniş tarım arazisine sahip ilçesi hangisi? - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdnk4ZUV3RTN0c2ptcVNUWk93V182ZzJEQ2RFUFctOGZqYm1ZSkc2bnpUdFc0WjJiNkNwbVlQRWI3OGEzZFZRQzd5M0pyX0lKd2xFc0hkN0dvZTc5UXNLX0J1ZTRzY2VuV05QaDMtLTRvWWxYMU14Rkc0QzcwMTFrSzdIZVdhRGdhV3g3TkNn?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T09:10:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsunhaber.com/ilkadim-belediyespor-sporcusundan-nakavtla-gelen-zafer",
-    "t": "İlkadım Belediyespor sporcusundan nakavtla gelen zafer",
-    "u": "https://www.samsunhaber.com/ilkadim-belediyespor-sporcusundan-nakavtla-gelen-zafer",
-    "src": "Samsun Haber",
-    "d": "2026-12-29T12:07:00+03:00",
-    "desc": "Samsun İlkadım Belediyespor Muay Thai Takımı sporcusu milli sporcu Aybar Doğan, ATTACK-2 Muay Thai Gecesi’nde rakibini nakavtla mağlup ederek 71 kilogram kategorisinde şampiyon oldu.",
-    "img": "https://samsunhabercom.teimg.com/crop/1280x720/samsunhaber-com/uploads/2026/12/zafer-5.jpg",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0M2dUliTnlNaFp4TmJFeFlUM29PVnNMY2pJeklKSzZFYjVBT0cyQlFaalVkLXM5ejVIQXdOS3dHOC1lSk1FMXJpTm9aS1hUVkJ4WHBJNjZjYXFidG5UcWdScHdmOGJ2b2ZqNmdUQ3E0QlFtelhFbmNEZkNCV1JrbkdEbUNjUVByNjJQVDVhcmxlaVVlTnp3aHR2SUhLQUx1UXIwWFZjX3FObnRUZ25oUFNacGV2T2pnellfam5BUU03dw?oc=5",
-    "t": "Samsun'da Lise Öğrencilerinin Mehter Takımı Çalışması, İki Uluslararası Ödül Kazandı - MEB",
-    "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU0M2dUliTnlNaFp4TmJFeFlUM29PVnNMY2pJeklKSzZFYjVBT0cyQlFaalVkLXM5ejVIQXdOS3dHOC1lSk1FMXJpTm9aS1hUVkJ4WHBJNjZjYXFidG5UcWdScHdmOGJ2b2ZqNmdUQ3E0QlFtelhFbmNEZkNCV1JrbkdEbUNjUVByNjJQVDVhcmxlaVVlTnp3aHR2SUhLQUx1UXIwWFZjX3FObnRUZ25oUFNacGV2T2pnellfam5BUU03dw?oc=5",
-    "src": "MEB",
-    "d": "2026-12-29T09:05:34+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Trafik/Kaza"
-  },
-  {
-    "id": "https://www.dengegazetesi.com.tr/sehir-gundemi-yeni-bolumu-2000da-50-210819h.htm",
-    "t": "Şehir Gündemi yeni bölümü 20:00'da",
-    "u": "https://www.dengegazetesi.com.tr/sehir-gundemi-yeni-bolumu-2000da-50-210819h.htm",
-    "src": "Denge Gazetesi",
-    "d": "2026-12-29T12:00:00+03:00",
-    "desc": "Denge Medya Grubu Başkanı Adnan Bahadır, Siyasi ve İdari İşler Danışmanı Mehmet Ali Coşkuner ve Gerçek Taraf Genel Yayın Yönetmeni Okan Çakır, 'Şehir Gündemi' programında YRP'de Suat Kılıç'ın istifasını ve Samsun'da kayyım atanan şirketleri değerlendirdi.",
-    "img": "https://d.dengegazetesi.com.tr/news/255347.jpg",
-    "kat": "Siyaset"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX05jcWx4MGtkcnRSbUxkdmx5U2xyZXhOM0c3VG5TWXVlSDJfMVNnNlFBZ2xsU0QwUjdIM0ljYVp3czVERThMcjlacDh1b1Zla05GeDVmbG9IZzNUWGFpdGVNLTJxXzVMX1E3dmRsYVJCUU8xQmQ5S0tMWWt2SmJtWWlLX2hqVUdHc25TNndTRzFtUXFyOWJnNnZnQ2FMLXNhT1ZfWWgxM0RHeHdUWEpaN09rZXg5cDdoa0NCbQ?oc=5",
-    "t": "Samsun'da Lise Öğrencilerinin Mehter Takımı Çalışması, İki Uluslararası Ödül Kazandı - MEB",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPX05jcWx4MGtkcnRSbUxkdmx5U2xyZXhOM0c3VG5TWXVlSDJfMVNnNlFBZ2xsU0QwUjdIM0ljYVp3czVERThMcjlacDh1b1Zla05GeDVmbG9IZzNUWGFpdGVNLTJxXzVMX1E3dmRsYVJCUU8xQmQ5S0tMWWt2SmJtWWlLX2hqVUdHc25TNndTRzFtUXFyOWJnNnZnQ2FMLXNhT1ZfWWgxM0RHeHdUWEpaN09rZXg5cDdoa0NCbQ?oc=5",
-    "src": "MEB",
-    "d": "2026-12-29T08:55:32+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Trafik/Kaza"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZW9LTDdRa0Z4VGk0RzFDV0JsVXVKRlpOWjhYQlR5VndqRHJGam85aFdlSlRsY21uVDVPcHk2RjNVV3JkN3ZLVFZpcU05RUExdVhTOS05b0ZjbFpCNm52VGlVeks4U0dwQmJDRU4yMkRBRTItSy1CMnVpOW9Jdkdxd1FveHJvM2RhNktNVThmUG44dVRNX1JKTHRyUkwwVXBZ?oc=5",
-    "t": "Samsun'da 8-14 yaş arası çocuklara müjde! Kayıtlar başladı - Gazete Vatan",
-    "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZW9LTDdRa0Z4VGk0RzFDV0JsVXVKRlpOWjhYQlR5VndqRHJGam85aFdlSlRsY21uVDVPcHk2RjNVV3JkN3ZLVFZpcU05RUExdVhTOS05b0ZjbFpCNm52VGlVeks4U0dwQmJDRU4yMkRBRTItSy1CMnVpOW9Jdkdxd1FveHJvM2RhNktNVThmUG44dVRNX1JKTHRyUkwwVXBZ?oc=5",
-    "src": "Gazete Vatan",
-    "d": "2026-12-29T08:53:24+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.gazetearena.com/samsunsporda-teknik-direktor-degisimi-yorumcularin-gundeminde",
-    "t": "Samsunspor'da teknik direktör değişimi yorumcuların gündeminde",
-    "u": "https://www.gazetearena.com/samsunsporda-teknik-direktor-degisimi-yorumcularin-gundeminde",
-    "src": "Gazete Arena",
-    "d": "2026-12-29T11:41:00+03:00",
-    "desc": "A Spor ekranlarında yayınlanan Spor Gündemi programında Samsunspor'un teknik direktör değişikliği sonrasındaki performansı değerlendirildi. Program yorumcularından KeremcanBulat, İbrahim Yavuz ve Mahmut Alpaslan, Nenad Bjelica'nın takıma katkısı, yönetimin teknik direktöre yaklaşımı ve yeni transferlerin uyum süreci hakkında görüşlerini paylaştı.",
-    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2026/12/gazete-arena-samsun-haber-6718.jpg",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbXhoakowMHFRQWYzOFFxWmVxdlVueTFKU3FULVVJM05HbUVfRFItQWc0cHUzbE8yYUU5dXUwMGp3OWhIT0tLdHNmNDlOT1RQYUprbjlnZHk3QndzZnFBV1hvRENoQUdtUW1IQnlFdlQtbWVuUEhSbDN4WUllemdkT1ZGN0xHdkpHUlFwUE1HYWFCRFNtQUNmM0Q0a0NIRkFHX0l4M19rYlZmbUE?oc=5",
-    "t": "Atakum Belediyespor Kış Voleybol Okulu kayıtları başladı - İhlas Haber Ajansı",
-    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbXhoakowMHFRQWYzOFFxWmVxdlVueTFKU3FULVVJM05HbUVfRFItQWc0cHUzbE8yYUU5dXUwMGp3OWhIT0tLdHNmNDlOT1RQYUprbjlnZHk3QndzZnFBV1hvRENoQUdtUW1IQnlFdlQtbWVuUEhSbDN4WUllemdkT1ZGN0xHdkpHUlFwUE1HYWFCRFNtQUNmM0Q0a0NIRkFHX0l4M19rYlZmbUE?oc=5",
-    "src": "İhlas Haber Ajansı",
-    "d": "2026-12-29T08:39:19+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://www.samsungazetesi.com/samsunun-en-eski-mezarligi-nerede",
-    "t": "Samsun'un en eski mezarlığı nerede?",
-    "u": "https://www.samsungazetesi.com/samsunun-en-eski-mezarligi-nerede",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T11:39:00+03:00",
-    "desc": "SAMSUN HABER... Samsun şehir merkezinin en eski mezarlıklarından biri olan Seyyid Kutbiddin Mezarlığı, yüzyıllardır kentin tarihi mirasını yaşatıyor.",
-    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2026/02/firtina-mezarlikta-hasara-neden-oldu-1.jpg",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0hLR3hIaC1OWVRkdlJwODVlaC1uQ0c2NlV4Skw1d0YyWFJZS0l5N09GX3hsZ3hQb29rUWJoQ245M0lCdHMycTF4QklwckxNdkJSbk9hSko5WVZqSkdtX1EzSWZaZ1E2NDBqeTlkeXkyUF80c2Jma3BHNDRRMFNzX1RBdHVSVU9KRFVxWmVib0NVVVR0aWp5RWV5bDQ1N1Itb3NxcExrLXVDVWVROXFoNmQ4SEZKUkNiZ1R0Qg?oc=5",
-    "t": "Atakum Belediyespor Kış Voleybol Okulu kayıtları başladı - Habertürk",
-    "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0hLR3hIaC1OWVRkdlJwODVlaC1uQ0c2NlV4Skw1d0YyWFJZS0l5N09GX3hsZ3hQb29rUWJoQ245M0lCdHMycTF4QklwckxNdkJSbk9hSko5WVZqSkdtX1EzSWZaZ1E2NDBqeTlkeXkyUF80c2Jma3BHNDRRMFNzX1RBdHVSVU9KRFVxWmVib0NVVVR0aWp5RWV5bDQ1N1Itb3NxcExrLXVDVWVROXFoNmQ4SEZKUkNiZ1R0Qg?oc=5",
-    "src": "Habertürk",
-    "d": "2026-12-29T08:39:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQTFRUnBYTGpFZ1BrX0RYVDJpQVc1OUZodHQ2dTNvMk9HMlJIS1VqQU5zQlJhVnVqUFR3a0RTWTk3RG5QRXJlMlpiSDJSLVBFRmQ2YnZaeHRKR3pTUW9UeHBlcVo1MWNwQ25jaEViXzMtVmVpUGFvUzkwY0hoR0J4eWFzbXFCS3FuV2E1ajFzVkN1VTVmN2hWdWJQSElmQ2NkYjdLZ1lfMTFWWVY2TmJiMVN0Mm04bUF4ZkVqVmIyUUNPazFPWmQwd0RocmVHN2o5M0FR?oc=5",
-    "t": "Keita, Arthylio Nade, Mulahusejnovic derken Samsunspor'da forvet bombası! Yüksel Yıldırım açıkladı - Gazete Vatan",
-    "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQTFRUnBYTGpFZ1BrX0RYVDJpQVc1OUZodHQ2dTNvMk9HMlJIS1VqQU5zQlJhVnVqUFR3a0RTWTk3RG5QRXJlMlpiSDJSLVBFRmQ2YnZaeHRKR3pTUW9UeHBlcVo1MWNwQ25jaEViXzMtVmVpUGFvUzkwY0hoR0J4eWFzbXFCS3FuV2E1ajFzVkN1VTVmN2hWdWJQSElmQ2NkYjdLZ1lfMTFWWVY2TmJiMVN0Mm04bUF4ZkVqVmIyUUNPazFPWmQwd0RocmVHN2o5M0FR?oc=5",
-    "src": "Gazete Vatan",
-    "d": "2026-12-29T08:38:35+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://www.gazetearena.com/bafrada-kokarcaya-karsi-seferberlik-cagrisi",
-    "t": "Bafra'da kokarcaya karşı seferberlik çağrısı",
-    "u": "https://www.gazetearena.com/bafrada-kokarcaya-karsi-seferberlik-cagrisi",
-    "src": "Gazete Arena",
-    "d": "2026-12-29T11:36:00+03:00",
-    "desc": "Samsun'un Bafra ilçesinde tarımsal üretimi tehdit eden kahverengi kokarcaya karşı vatandaşlara kışlak mücadelesi çağrısı yapıldı.",
-    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2026/12/bafrada-kahverengi-kokarca.jpg",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsungazetesi.com/video/samsunun-cocukluk-hatirasi-kaptan-amcanin-bilinmeyen-hikayesi",
-    "t": "Samsun'un çocukluk hatırası Kaptan Amca'nın bilinmeyen hikayesi",
-    "u": "https://www.samsungazetesi.com/video/samsunun-cocukluk-hatirasi-kaptan-amcanin-bilinmeyen-hikayesi",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T11:32:00+03:00",
-    "desc": "Samsun'da nesiller boyunca çocukların ilgi odağı olan Kaptan Amca'nın İstanbul'dan Samsun'a uzanan hikâyesini, 1963 yılından bu yana esnaflık yapan Yüksel Çakmaker anlattı.",
-    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2026/12/samsunun-cocukluk-hatirasi-kaptan-amcanin-bilinmeyen-hikayesi.jpg",
-    "kat": "Ekonomi"
-  },
-  {
-    "id": "https://www.samsuncanlihaber.com/samsunun-cocukluk-hatirasi-kaptan-amcanin-bilinmeyen-hikayesi",
-    "t": "Samsun'un çocukluk hatırası Kaptan Amca'nın bilinmeyen hikayesi",
-    "u": "https://www.samsuncanlihaber.com/samsunun-cocukluk-hatirasi-kaptan-amcanin-bilinmeyen-hikayesi",
-    "src": "Samsun Canlı Haber",
-    "d": "2026-12-29T11:32:00+03:00",
-    "desc": "Samsun'da nesiller boyunca çocukların ilgi odağı olan Kaptan Amca'nın İstanbul'dan Samsun'a uzanan hikâyesini, 1963 yılından bu yana esnaflık yapan Yüksel Çakmaker anlattı.",
-    "img": "https://samsuncanlihabercom.teimg.com/crop/1280x720/samsuncanlihaber-com/uploads/2026/12/samsunun-cocukluk-hatirasi-kaptan-amcanin-bilinmeyen-hikayesi.jpg",
-    "kat": "Ekonomi"
-  },
-  {
-    "id": "https://www.samsungazetesi.com/samsunda-ocak-ayi-konser-takvimi-belli-oldu",
-    "t": "Samsun'da ocak ayı konser takvimi belli oldu!",
-    "u": "https://www.samsungazetesi.com/samsunda-ocak-ayi-konser-takvimi-belli-oldu",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T11:30:00+03:00",
-    "desc": "SAMSUN HABER... Samsun'da 2027 yılının ilk ayında düzenlenecek konserlerin programı şekillenmeye başladı. İşte konser tarihleri, mekânları ve bilet fiyatları.",
-    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2026/12/unlu-sanatcilar-samsuna-geliyor-iste-konser-takvimi-5.png",
-    "kat": "Ekonomi"
-  },
-  {
-    "id": "https://www.samsungazetesi.com/samsunsporun-kurulus-hikayesi-1927-mi-1965-mi",
-    "t": "Samsunspor'un kuruluş hikâyesi: 1927 mi, 1965 mi?",
-    "u": "https://www.samsungazetesi.com/samsunsporun-kurulus-hikayesi-1927-mi-1965-mi",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T11:30:00+03:00",
-    "desc": "SAMSUNSPOR HABER... Samsunspor'un resmî kuruluş tarihi 30 Haziran 1965 olarak kabul edilse de Kırmızı-Beyazlı kulübün tarihsel kökleri 1927 yılına kadar uzanıyor.",
-    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2026/12/samsunsporun-kurulus-hikayesi-1927-mi-1965-mi.webp",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MN3Q3QXZDb0U4a2t3QVNEUUdMaFMzU25EMTR0RlNrUV91bnNqU0FoYzFCOWM2Q0lhSUtVUXd4WmtCMDVHLTlRUVdhUVhBdnhwY0lvRV9LRkQ1MkhtNGhGRkNjZEMyYWE4djNTT1FOTUQ2ck5yTzlRUU5weEYxakU?oc=5",
-    "t": "Samsun ocak 2027 konserleri ve bilet fiyatları - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5MN3Q3QXZDb0U4a2t3QVNEUUdMaFMzU25EMTR0RlNrUV91bnNqU0FoYzFCOWM2Q0lhSUtVUXd4WmtCMDVHLTlRUVdhUVhBdnhwY0lvRV9LRkQ1MkhtNGhGRkNjZEMyYWE4djNTT1FOTUQ2ck5yTzlRUU5weEYxakU?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T08:30:00+00:00",
-    "desc": "",
-    "img": "",
-    "kat": "Ekonomi"
-  },
-  {
-    "id": "https://www.gazetearena.com/samsunsporda-istikrar-abidesi-tomasson",
-    "t": "Samsunspor'da istikrar abidesi Tomasson!",
-    "u": "https://www.gazetearena.com/samsunsporda-istikrar-abidesi-tomasson",
-    "src": "Gazete Arena",
-    "d": "2026-12-29T11:29:00+03:00",
-    "desc": "Samsunspor'un 2026-2027 Trendyol Süper Lig ilk yarısında oynadığı 16 maçın tamamına ilk 11'de çıkan Logi Tomasson, 1.440 dakika sahada kaldı",
-    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2026/12/gazete-arena-samsun-haber-6717.jpg",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://acikgazete.com/kose-yazilari/trumpin-kubaya-saldirisina-ik-tepkiler/",
-    "t": "Trump’ın Küba’ya saldırısına ik tepkiler",
-    "u": "https://acikgazete.com/kose-yazilari/trumpin-kubaya-saldirisina-ik-tepkiler/",
-    "src": "Açık Gazete",
-    "d": "2026-12-29T08:26:56+00:00",
-    "desc": "Kriz Gözlemevi (Observatorio de la crisis), 28 Aralık 2026 Çeşitli kaynaklar ABD Başkanı Donald Trump, 28 Aralık&#8217;ta yaptığı açıklamada ABD&#8217;nin Küba&#8217;ya saldırdığını duyurdu. Trump, Truth Social hesabından yaptığı paylaşımda, &#8220;Emrimle, Amerika Birleşik Devletleri Silahlı Kuvvetleri ve ABD Güney Komutanlığı, Küba&#8217;nın büyük çaplı saldırı amaçlı insansız hava aracı (İHA) v",
-    "img": "",
-    "kat": "Asayiş"
-  },
-  {
-    "id": "https://www.gazetearena.com/samsunsporun-genc-yildizlari-antalyada-sahne-alacak",
-    "t": "Samsunspor'un genç yıldızları Antalya'da sahne alacak",
-    "u": "https://www.gazetearena.com/samsunsporun-genc-yildizlari-antalyada-sahne-alacak",
-    "src": "Gazete Arena",
-    "d": "2026-12-29T11:24:00+03:00",
-    "desc": "Samsunspor Futbol Akademisi, 25-27 Ocak 2027 tarihlerinde Antalya'nın Side bölgesinde düzenlenecek 8. Geleneksel Sömestr Cup'a katılacak.",
-    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2026/12/samsunsporun-genc-yildizlari-antalyada.jpg",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://www.gazetearena.com/samsunspor-taha-sahin-ile-ilgileniyor",
-    "t": "Samsunspor, Taha Şahin ile ilgileniyor",
-    "u": "https://www.gazetearena.com/samsunspor-taha-sahin-ile-ilgileniyor",
-    "src": "Gazete Arena",
-    "d": "2026-12-29T11:23:00+03:00",
-    "desc": "Samsunspor'un ara transfer döneminde sağ bek takviyesi için Çaykur Rizespor forması giyen Muhammet Taha Şahin ile ciddi şekilde ilgilendiği öne sürüldü",
-    "img": "https://gazetearenacom.teimg.com/crop/1280x720/gazetearena-com/uploads/2026/12/gazete-arena-samsun-haber-6716.jpg",
-    "kat": "Spor"
-  },
-  {
-    "id": "https://acikgazete.com/kose-yazilari/yusuf-yavuz/kemerdeki-isgal-ve-yagmaya-suc-duyurusu-2/",
-    "t": "Kemer’deki işgal ve yağmaya suç duyurusu!",
-    "u": "https://acikgazete.com/kose-yazilari/yusuf-yavuz/kemerdeki-isgal-ve-yagmaya-suc-duyurusu-2/",
-    "src": "Açık Gazete",
-    "d": "2026-12-29T08:22:15+00:00",
-    "desc": "YUSUF YAVUZ / AÇIK GAZETE &#8211; Kemer ve Konyaaltı sahilinde toplam 312 bin m2’lik kamu arazisinin turizm işletmelerinin işgali altında olduğu öne sürülen suç duyurusunda sorumlular hakkında işlem yapılması talep edildi… Antalya’nın Kemer ilçesinde yıllardır tartışma konusu olan kıyı ve orman işgalleri ile kaçak yapılaşmalar hakkında Antalya Cumhuriyet Başsavcılığı’na suç duyurusunda bulunuldu. ",
-    "img": "",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://www.samsungazetesi.com/samsunun-en-ruzgarli-ilcesi-hangisi",
-    "t": "Samsun'un en rüzgârlı ilçesi hangisi?",
-    "u": "https://www.samsungazetesi.com/samsunun-en-ruzgarli-ilcesi-hangisi",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T11:22:00+03:00",
-    "desc": "SAMSUN HABER... Samsun'daki geçmiş meteorolojik ölçümler karşılaştırıldığında, yıllık ortalama rüzgâr hızının en yüksek olduğu ilçe Çarşamba olarak öne çıkıyor.",
-    "img": "https://samsungazetesicom.teimg.com/crop/1280x720/samsungazetesi-com/uploads/2026/11/h-a-v-a-d-u-r-u-m-u-17.webp",
-    "kat": "Gündem"
-  },
-  {
-    "id": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TS2U1bTdXZ1pjVWdYaW9fUmxXX2JUeTRRamMtNml6V1lzQW51ZDFaX3hHYVprNnlfekhuSzBZbzNNOG5wUUpHUVFKVVNfNDRMajQyOTFPN3NOR0s1c0FDV3dqZVBueW1iVmpVbzR0Sm8xeGJ4?oc=5",
-    "t": "Samsun'un en rüzgârlı ilçesi hangisi? - Samsun Gazetesi",
-    "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9TS2U1bTdXZ1pjVWdYaW9fUmxXX2JUeTRRamMtNml6V1lzQW51ZDFaX3hHYVprNnlfekhuSzBZbzNNOG5wUUpHUVFKVVNfNDRMajQyOTFPN3NOR0s1c0FDV3dqZVBueW1iVmpVbzR0Sm8xeGJ4?oc=5",
-    "src": "Samsun Gazetesi",
-    "d": "2026-12-29T08:22:00+00:00",
-    "desc": "",
     "img": "",
     "kat": "Gündem"
   }
